@@ -1,6 +1,6 @@
-# MRR Radar — 10 dicembre 2026
+# MRR Radar — 11 dicembre 2026
 
-2004 startup tracciate · 123 snapshot · storico dal 2026-08-08
+2012 startup tracciate · 124 snapshot · storico dal 2026-08-08
 
 ## Categorie in movimento
 
@@ -8,32 +8,32 @@
 | Categoria | Crescita mediana 7g | In crescita | Tracciate |
 |---|---|---|---|
 | marketplace | +11.2% | 1 | 4 |
-| games | +0.9% | 1 | 5 |
 | recruiting | -0.5% | 1 | 5 |
 | iot-hardware | +4.4% | 1 | 6 |
+| analytics | +0.6% | 1 | 6 |
+| developer-tools | +0.5% | 1 | 9 |
 | sales | +0.1% | 1 | 9 |
-| developer-tools | +0.0% | 1 | 9 |
-| ecommerce | -0.0% | 1 | 18 |
-| entertainment | +2.8% | 0 | 8 |
-| real-estate | +2.0% | 0 | 4 |
-| no-code | +1.5% | 0 | 4 |
-| fintech | +1.1% | 0 | 4 |
-| analytics | +0.6% | 0 | 6 |
+| entertainment | +2.8% | 0 | 9 |
+| real-estate | +2.1% | 0 | 4 |
+| fintech | +1.3% | 0 | 4 |
+| games | +0.9% | 0 | 5 |
+| no-code | +0.6% | 0 | 4 |
+| health-fitness | +0.0% | 0 | 14 |
 | utilities | +0.0% | 0 | 5 |
 | saas | +0.0% | 0 | 21 |
 | customer-support | +0.0% | 0 | 10 |
 | ai | +0.0% | 0 | 36 |
 | productivity | +0.0% | 0 | 12 |
-| health-fitness | +0.0% | 0 | 14 |
 | community | +0.0% | 0 | 9 |
 | green-tech | +0.0% | 0 | 4 |
-| education | -0.2% | 0 | 8 |
+| ecommerce | -0.0% | 0 | 18 |
+| education | -0.3% | 0 | 8 |
 | mobile-apps | -0.8% | 0 | 11 |
 | travel | -1.2% | 0 | 3 |
-| design-tools | -1.3% | 0 | 11 |
 | news-magazines | -1.5% | 0 | 7 |
-| marketing | -2.6% | 0 | 10 |
-| social-media | -4.2% | 0 | 3 |
+| design-tools | -1.5% | 0 | 11 |
+| marketing | -1.9% | 0 | 10 |
+| social-media | -4.1% | 0 | 3 |
 | crypto-web3 | -51.9% | 0 | 3 |
 
 ## In accelerazione
@@ -45,58 +45,58 @@ Le 20 con `accel` piu' alto e MRR fra $200 e $10k.
 | 2 | Creathoon.com | n/d | $356 | +43.6% | +68.5% | 4 | 77 | https://trustmrr.com/startup/creathoon-com |
 | 3 | Stealth Company | n/d | $497 | +68.6% | +63.0% | 0 | 62 | https://trustmrr.com/startup/stealth-company-85 |
 | 4 | interviewcopilot.ai | n/d | $894 | +82.5% | +57.5% | 0 | 68 | https://trustmrr.com/startup/interviewcopilot-ai |
-| 5 | DalalOS | n/d | $216 | +124.7% | +53.1% | 7 | 100 | https://trustmrr.com/startup/dalalos |
-| 6 | KreatorflowAI | n/d | $7,123 | +120.6% | +50.8% | 11 | 100 | https://trustmrr.com/startup/kreatorflowai |
-| 7 | Kommander | n/d | $540 | +42.5% | +43.8% | 0 | 48 | https://trustmrr.com/startup/kommander |
-| 8 | Dreamini AI | n/d | $1,147 | +35.9% | +43.1% | 4 | 70 | https://trustmrr.com/startup/dreamini-ai |
-| 9 | Anim8 | n/d | $1,281 | +41.9% | +42.4% | 0 | 46 | https://trustmrr.com/startup/ternary-studios |
-| 10 | ByeCut: AI Video Editor | n/d | $1,192 | +57.6% | +41.0% | 0 | 52 | https://trustmrr.com/startup/byecut |
-| 11 | kdpbook.io | n/d | $9,972 | +55.3% | +40.4% | 22 | 75 | https://trustmrr.com/startup/kdpbook |
-| 12 | Unnamed Company | n/d | $2,738 | -1.8% | +40.2% | 0 | 28 | https://trustmrr.com/startup/whitelabel-ai-assistants-builder-huge-opportunity-98-margin-250k |
-| 13 | ProjectHQ | n/d | $346 | +40.1% | +40.1% | 0 | 44 | https://trustmrr.com/startup/projecthq |
-| 14 | Whappy, Inc. | n/d | $654 | +32.9% | +33.0% | 0 | 36 | https://trustmrr.com/startup/whappy-inc |
-| 15 | Private Venture | n/d | $4,166 | -2.0% | +29.1% | 0 | 20 | https://trustmrr.com/startup/the-caribbean-s-ai |
-| 16 | AITube | n/d | $560 | +24.4% | +27.7% | 5 | 54 | https://trustmrr.com/startup/aitube |
-| 17 | TruckerDB | n/d | $1,732 | +20.8% | +27.2% | 0 | 27 | https://trustmrr.com/startup/truckerdb |
-| 18 | Confidential Startup | n/d | $7,255 | +82.8% | +25.4% | 8 | 76 | https://trustmrr.com/startup/confidential-startup-29 |
-| 19 | ChillScript: Content Ideas | n/d | $374 | +34.5% | +22.9% | 0 | 30 | https://trustmrr.com/startup/chillscript-content-ideas |
-| 20 | Stalkr | n/d | $319 | +22.2% | +22.2% | 0 | 24 | https://trustmrr.com/startup/stalkr |
+| 5 | KreatorflowAI | n/d | $7,123 | +120.6% | +50.8% | 11 | 100 | https://trustmrr.com/startup/kreatorflowai |
+| 6 | DalalOS | n/d | $242 | +131.3% | +44.9% | 8 | 96 | https://trustmrr.com/startup/dalalos |
+| 7 | Dreamini AI | n/d | $1,147 | +35.9% | +43.1% | 4 | 70 | https://trustmrr.com/startup/dreamini-ai |
+| 8 | Anim8 | n/d | $1,281 | +41.9% | +42.4% | 0 | 46 | https://trustmrr.com/startup/ternary-studios |
+| 9 | ByeCut: AI Video Editor | n/d | $1,192 | +57.6% | +41.0% | 0 | 52 | https://trustmrr.com/startup/byecut |
+| 10 | Unnamed Company | n/d | $2,738 | -1.8% | +40.2% | 0 | 28 | https://trustmrr.com/startup/whitelabel-ai-assistants-builder-huge-opportunity-98-margin-250k |
+| 11 | ProjectHQ | n/d | $346 | +40.1% | +40.1% | 0 | 44 | https://trustmrr.com/startup/projecthq |
+| 12 | Whappy, Inc. | n/d | $654 | +32.9% | +33.0% | 0 | 36 | https://trustmrr.com/startup/whappy-inc |
+| 13 | Private Venture | n/d | $4,166 | -2.0% | +29.1% | 0 | 20 | https://trustmrr.com/startup/the-caribbean-s-ai |
+| 14 | AITube | n/d | $560 | +24.4% | +27.7% | 5 | 54 | https://trustmrr.com/startup/aitube |
+| 15 | Confidential Startup | n/d | $7,255 | +82.8% | +25.4% | 8 | 76 | https://trustmrr.com/startup/confidential-startup-29 |
+| 16 | ChillScript: Content Ideas | n/d | $374 | +34.5% | +22.9% | 0 | 30 | https://trustmrr.com/startup/chillscript-content-ideas |
+| 17 | Stalkr | n/d | $319 | +22.2% | +22.2% | 0 | 24 | https://trustmrr.com/startup/stalkr |
+| 18 | Maverick Intelligence, Inc. | n/d | $7,084 | +21.4% | +19.7% | 0 | 22 | https://trustmrr.com/startup/maverick-intelligence-inc |
+| 19 | freehire | n/d | $1,644 | +53.8% | +18.7% | 1 | 41 | https://trustmrr.com/startup/freehire |
+| 20 | InsideJobs.tech | n/d | $219 | +16.4% | +17.7% | 0 | 19 | https://trustmrr.com/startup/insidejobs-tech |
 
 ## Nuove entrate
 Comparse negli ultimi 14 giorni, ordinate per MRR.
 
 | Prodotto | Categoria | MRR | Link |
 |---|---|---|---|
-| Polifly | n/d | $372,100 | https://trustmrr.com/startup/polifly |
-| Confidential Startup | productivity | $77,138 | https://trustmrr.com/startup/cow |
-| GigRadar | ai | $72,102 | https://trustmrr.com/startup/gigradar |
-| BIG Digital Download | n/d | $39,848 | https://trustmrr.com/startup/big-digital-download |
-| LensAI: Reverse Image Search | utilities | $36,557 | https://trustmrr.com/startup/lensai-reverse-image-search |
-| Distribb | n/d | $30,266 | https://trustmrr.com/startup/distribb |
-| Sales Agency | n/d | $29,000 | https://trustmrr.com/startup/doyle-sales |
-| Amazing Marvin | productivity | $27,457 | https://trustmrr.com/startup/amazing-marvin-amazing-gmbh |
+| Polifly | n/d | $374,759 | https://trustmrr.com/startup/polifly |
+| Confidential Startup | productivity | $77,191 | https://trustmrr.com/startup/cow |
+| GigRadar | ai | $71,903 | https://trustmrr.com/startup/gigradar |
+| BIG Digital Download | n/d | $39,858 | https://trustmrr.com/startup/big-digital-download |
+| LensAI: Reverse Image Search | utilities | $37,339 | https://trustmrr.com/startup/lensai-reverse-image-search |
+| Distribb | n/d | $30,243 | https://trustmrr.com/startup/distribb |
+| Amazing Marvin | productivity | $27,385 | https://trustmrr.com/startup/amazing-marvin-amazing-gmbh |
+| Sales Agency | n/d | $27,000 | https://trustmrr.com/startup/doyle-sales |
 | Get Video Call Now | n/d | $26,192 | https://trustmrr.com/startup/get-video-call-now |
-| nutrIA | health-fitness | $24,008 | https://trustmrr.com/startup/nutria |
+| nutrIA | health-fitness | $23,999 | https://trustmrr.com/startup/nutria |
 | Anonymous Startup | n/d | $18,498 | https://trustmrr.com/startup/startup-012f1e80d9b2 |
-| Vsub | n/d | $11,644 | https://trustmrr.com/startup/vsub |
+| Vsub | n/d | $11,714 | https://trustmrr.com/startup/vsub |
 | Local SEO Bot | n/d | $10,423 | https://trustmrr.com/startup/local-seo-bot |
 | Bavlio | n/d | $4,933 | https://trustmrr.com/startup/bavlio |
-| Wireflow AI | n/d | $4,494 | https://trustmrr.com/startup/wireflow-ai |
+| Wireflow AI | n/d | $4,434 | https://trustmrr.com/startup/wireflow-ai |
 | Pennyloot | n/d | $3,521 | https://trustmrr.com/startup/pennyloot |
 | Anonymous Startup | n/d | $2,641 | https://trustmrr.com/startup/anonymous-startup-110 |
 | Tokfluence | n/d | $2,180 | https://trustmrr.com/startup/tokfluence |
-| RemJobs | n/d | $1,776 | https://trustmrr.com/startup/remjobs |
+| RemJobs | n/d | $1,960 | https://trustmrr.com/startup/remjobs |
+| QuoteDeck | n/d | $1,700 | https://trustmrr.com/startup/quotedeck-llc |
 | NjectAI | n/d | $1,426 | https://trustmrr.com/startup/njectai |
 | Ficiel | n/d | $1,204 | https://trustmrr.com/startup/ficiel |
-| Stealth Company | n/d | $1,049 | https://trustmrr.com/startup/startup-baf5458fc158 |
+| Stealth Company | n/d | $1,047 | https://trustmrr.com/startup/startup-baf5458fc158 |
 | Welsenes Brothers V.O.F. | n/d | $1,043 | https://trustmrr.com/startup/welsenes-brothers-v-o-f |
 | LISTMINER | n/d | $1,000 | https://trustmrr.com/startup/listminer |
-| Naviboss | n/d | $871 | https://trustmrr.com/startup/naviboss |
+| Naviboss | n/d | $907 | https://trustmrr.com/startup/naviboss |
+| Unnamed Company | n/d | $829 | https://trustmrr.com/startup/unnamed-company-87 |
+| Tayang | n/d | $803 | https://trustmrr.com/startup/tayang |
 | Runsonwhat | n/d | $800 | https://trustmrr.com/startup/runsonwhat |
-| Tayang | n/d | $789 | https://trustmrr.com/startup/tayang |
-| Unnamed Company | n/d | $779 | https://trustmrr.com/startup/unnamed-company-87 |
 | Orba | n/d | $761 | https://trustmrr.com/startup/orba |
-| TurnShift | n/d | $597 | https://trustmrr.com/startup/turnshift |
 
 ## Streak piu' lunghe
 Crescita ininterrotta da almeno 3 snapshot.
@@ -105,34 +105,34 @@ Crescita ininterrotta da almeno 3 snapshot.
 |---|---|---|---|
 | Private Enterprise | 36 | $27,802 | https://trustmrr.com/startup/startup-f3f1223a4583 |
 | Skillry | 30 | $4,184 | https://trustmrr.com/startup/skillry |
-| kdpbook.io | 22 | $9,972 | https://trustmrr.com/startup/kdpbook |
-| Chessigma | 21 | $14,132 | https://trustmrr.com/startup/chessigma |
+| kdpbook.io | 23 | $10,570 | https://trustmrr.com/startup/kdpbook |
 | Ritmo | 18 | $6,627 | https://trustmrr.com/startup/ritmoapp |
 | The Stealthiest of Ventures | 16 | $26,866 | https://trustmrr.com/startup/aleksandersivertsen |
-| DirectRoles | 15 | $57,542 | https://trustmrr.com/startup/directroles |
-| Stealth Company | 13 | $4,397 | https://trustmrr.com/startup/startup-8851513929e3 |
+| DirectRoles | 16 | $58,994 | https://trustmrr.com/startup/directroles |
+| Stealth Company | 14 | $4,447 | https://trustmrr.com/startup/startup-8851513929e3 |
 | Dalea AI | 12 | $3,186 | https://trustmrr.com/startup/dalea-ai |
 | Private Venture | 12 | $1,341 | https://trustmrr.com/startup/private-venture-89 |
 | TrendStory | 11 | $87,681 | https://trustmrr.com/startup/trendstory |
 | KreatorflowAI | 11 | $7,123 | https://trustmrr.com/startup/kreatorflowai |
-| Autoclip | 10 | $26,669 | https://trustmrr.com/startup/autoclip |
+| Autoclip | 11 | $27,064 | https://trustmrr.com/startup/autoclip |
 | Ring Widget - Oura Ring widgets | 9 | $347 | https://trustmrr.com/startup/ring-widget-widgets-for-oura-ring |
 | Anonymous Startup | 9 | $16,713 | https://trustmrr.com/startup/startup-b073bcd5ff60 |
 | bytemail | 9 | $539 | https://trustmrr.com/startup/bytemail |
 | Anonymous Startup | 8 | $11,904 | https://trustmrr.com/startup/anonymous-startup-30 |
 | Confidential Startup | 8 | $7,255 | https://trustmrr.com/startup/confidential-startup-29 |
 | helumi | 8 | $639 | https://trustmrr.com/startup/helumi |
+| DalalOS | 8 | $242 | https://trustmrr.com/startup/dalalos |
+| Polifly | 8 | $374,759 | https://trustmrr.com/startup/polifly |
 | Private Venture | 7 | $48,100 | https://trustmrr.com/startup/private-venture-76 |
-| DalalOS | 7 | $216 | https://trustmrr.com/startup/dalalos |
-| Polifly | 7 | $372,100 | https://trustmrr.com/startup/polifly |
+| AnyRouter | 6 | $475 | https://trustmrr.com/startup/anyrouter |
 | Private Enterprise | 6 | $1,994 | https://trustmrr.com/startup/private-enterprise-39 |
 | Tifox | 6 | $112 | https://trustmrr.com/startup/tifox |
 | Stealth Company | 6 | $8,347 | https://trustmrr.com/startup/stealth-company-63 |
 | studyai.fr | 6 | $237 | https://trustmrr.com/startup/studyai-fr |
 | Sublo | 6 | $2,215 | https://trustmrr.com/startup/sublo |
-| AnyRouter | 5 | $472 | https://trustmrr.com/startup/anyrouter |
+| Postiz | 5 | $539,700 | https://trustmrr.com/startup/postiz |
 | StreamClipping | 5 | $2,292 | https://trustmrr.com/startup/streamclipping |
-| AITube | 5 | $560 | https://trustmrr.com/startup/aitube |
+| Tether Mobile | 5 | $3,961 | https://trustmrr.com/startup/tether-mobile |
 
 ## Tabella completa
 Tutte le startup con storico sufficiente, ordinate per score.
@@ -140,10 +140,9 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Prodotto | Categoria | MRR | 7g | Accel | Streak | Score | Link |
 |---|---|---|---|---|---|---|---|
 | KreatorflowAI | n/d | $7,123 | +120.6% | +50.8% | 11 | 100 | https://trustmrr.com/startup/kreatorflowai |
-| DalalOS | n/d | $216 | +124.7% | +53.1% | 7 | 100 | https://trustmrr.com/startup/dalalos |
+| DalalOS | n/d | $242 | +131.3% | +44.9% | 8 | 96 | https://trustmrr.com/startup/dalalos |
 | Creathoon.com | n/d | $356 | +43.6% | +68.5% | 4 | 77 | https://trustmrr.com/startup/creathoon-com |
 | Confidential Startup | n/d | $7,255 | +82.8% | +25.4% | 8 | 76 | https://trustmrr.com/startup/confidential-startup-29 |
-| kdpbook.io | n/d | $9,972 | +55.3% | +40.4% | 22 | 75 | https://trustmrr.com/startup/kdpbook |
 | Dreamini AI | n/d | $1,147 | +35.9% | +43.1% | 4 | 70 | https://trustmrr.com/startup/dreamini-ai |
 | interviewcopilot.ai | n/d | $894 | +82.5% | +57.5% | 0 | 68 | https://trustmrr.com/startup/interviewcopilot-ai |
 | Stealth Company | n/d | $497 | +68.6% | +63.0% | 0 | 62 | https://trustmrr.com/startup/stealth-company-85 |
@@ -152,180 +151,175 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | ByeCut: AI Video Editor | n/d | $1,192 | +57.6% | +41.0% | 0 | 52 | https://trustmrr.com/startup/byecut |
 | Reelfolio | n/d | $837 | +38.8% | +14.7% | 4 | 51 | https://trustmrr.com/startup/reelfolio |
 | Ritmo | n/d | $6,627 | +58.0% | -10.4% | 18 | 48 | https://trustmrr.com/startup/ritmoapp |
-| Kommander | n/d | $540 | +42.5% | +43.8% | 0 | 48 | https://trustmrr.com/startup/kommander |
 | Anim8 | n/d | $1,281 | +41.9% | +42.4% | 0 | 46 | https://trustmrr.com/startup/ternary-studios |
 | ProjectHQ | n/d | $346 | +40.1% | +40.1% | 0 | 44 | https://trustmrr.com/startup/projecthq |
-| Hidden Business | n/d | $10,252 | +87.8% | +46.3% | 1 | 44 | https://trustmrr.com/startup/redlift |
+| kdpbook.io | n/d | $10,570 | +56.2% | +37.7% | 23 | 44 | https://trustmrr.com/startup/kdpbook |
+| freehire | n/d | $1,644 | +53.8% | +18.7% | 1 | 41 | https://trustmrr.com/startup/freehire |
 | GotEmail | n/d | $280 | +122.2% | -34.9% | 0 | 40 | https://trustmrr.com/startup/gotemail |
 | HarperAI | real-estate | $2,620 | +9.6% | +71.2% | 0 | 39 | https://trustmrr.com/startup/harper |
-| Tether Mobile | n/d | $3,817 | +14.3% | +9.2% | 4 | 37 | https://trustmrr.com/startup/tether-mobile |
+| Graceup | n/d | $145 | +122.7% | +113.3% | 3 | 38 | https://trustmrr.com/startup/graceup |
 | Whappy, Inc. | n/d | $654 | +32.9% | +33.0% | 0 | 36 | https://trustmrr.com/startup/whappy-inc |
-| BackPedal Ltd | iot-hardware | $43,321 | +53.1% | +74.4% | 0 | 34 | https://trustmrr.com/startup/backpedal-ltd |
+| Tether Mobile | n/d | $3,961 | +15.5% | +6.1% | 5 | 35 | https://trustmrr.com/startup/tether-mobile |
+| BackPedal Ltd | iot-hardware | $43,221 | +53.2% | +74.8% | 0 | 34 | https://trustmrr.com/startup/backpedal-ltd |
 | Ring Widget - Oura Ring widgets | n/d | $347 | +12.2% | +4.6% | 9 | 33 | https://trustmrr.com/startup/ring-widget-widgets-for-oura-ring |
+| Zylo | n/d | $1,696 | +36.8% | -48.3% | 3 | 33 | https://trustmrr.com/startup/zylo |
 | Anonymous Startup | n/d | $460 | +19.0% | -9.9% | 4 | 33 | https://trustmrr.com/startup/startup-8d85cb3bc7b9 |
 | Skillry | n/d | $4,184 | +19.8% | -11.6% | 30 | 33 | https://trustmrr.com/startup/skillry |
-| Halff.io | n/d | $22 | +99.6% | +101.0% | 1 | 32 | https://trustmrr.com/startup/halff-io |
 | soracai.com | n/d | $669 | +47.8% | n/d | 2 | 32 | https://trustmrr.com/startup/soracai-com |
 | Wordlize | n/d | $36,583 | +192.7% | -31.4% | 2 | 32 | https://trustmrr.com/startup/unnamed-company-43 |
-| Graceup | n/d | $119 | +83.1% | +73.7% | 2 | 32 | https://trustmrr.com/startup/graceup |
-| AnyRouter | n/d | $472 | +13.5% | -2.6% | 5 | 30 | https://trustmrr.com/startup/anyrouter |
+| Bazzly | n/d | $49,139 | +20.0% | +28.0% | 4 | 32 | https://trustmrr.com/startup/bazzly |
+| AnyRouter | n/d | $475 | +14.1% | -8.4% | 6 | 31 | https://trustmrr.com/startup/anyrouter |
+| Chess It Up | n/d | $490 | +13.7% | +7.5% | 3 | 30 | https://trustmrr.com/startup/chess-it-up |
+| TikMonitor | n/d | $2,749 | +11.9% | -4.1% | 4 | 30 | https://trustmrr.com/startup/tikmonitor |
+| Halff.io | n/d | $22 | +99.5% | +100.9% | 0 | 30 | https://trustmrr.com/startup/halff-io |
 | Slidekick | n/d | $10 | +100.0% | +100.0% | 0 | 30 | https://trustmrr.com/startup/slidekick |
 | Seoduel.com | n/d | $158 | +100.0% | +100.0% | 0 | 30 | https://trustmrr.com/startup/seoduel-com |
 | AIWA | n/d | $166 | +100.0% | +100.0% | 0 | 30 | https://trustmrr.com/startup/aiwa |
 | Talent Tech Global Limited | developer-tools | $57 | +714.3% | +743.6% | 0 | 30 | https://trustmrr.com/startup/talent-tech-global-limited |
 | ChillScript: Content Ideas | n/d | $374 | +34.5% | +22.9% | 0 | 30 | https://trustmrr.com/startup/chillscript-content-ideas |
-| Stealth Company | n/d | $4,397 | +12.1% | -0.1% | 13 | 30 | https://trustmrr.com/startup/startup-8851513929e3 |
+| Stealth Company | n/d | $4,447 | +12.0% | -0.5% | 14 | 30 | https://trustmrr.com/startup/startup-8851513929e3 |
 | SitesGen | n/d | $38 | +100.0% | +100.0% | 0 | 30 | https://trustmrr.com/startup/sitesgen |
 | ManifestAI Gratitude Journal | n/d | $24 | +233.1% | +302.0% | 0 | 30 | https://trustmrr.com/startup/manifestai-gratitude-journal |
-| Zylo | n/d | $1,582 | +40.5% | -27.6% | 2 | 29 | https://trustmrr.com/startup/zylo |
+| LooksBench | n/d | $288 | +44.0% | n/d | 2 | 30 | https://trustmrr.com/startup/ratemyfaceai |
 | Unnamed Company | n/d | $2,738 | -1.8% | +40.2% | 0 | 28 | https://trustmrr.com/startup/whitelabel-ai-assistants-builder-huge-opportunity-98-margin-250k |
 | Sublo | n/d | $2,215 | +7.5% | -0.6% | 6 | 28 | https://trustmrr.com/startup/sublo |
-| Autoclip | n/d | $26,669 | +16.5% | +20.6% | 10 | 28 | https://trustmrr.com/startup/autoclip |
-| TruckerDB | n/d | $1,732 | +20.8% | +27.2% | 0 | 27 | https://trustmrr.com/startup/truckerdb |
 | Adgenius | n/d | $2,703 | +20.2% | -94.0% | 3 | 27 | https://trustmrr.com/startup/paddle-business-28 |
-| OpenTweet | n/d | $4,737 | +5.4% | +7.1% | 3 | 26 | https://trustmrr.com/startup/opentweet |
-| freehire | n/d | $1,544 | +47.9% | +9.2% | 0 | 26 | https://trustmrr.com/startup/freehire |
 | StreamClipping | n/d | $2,292 | n/d | n/d | 5 | 25 | https://trustmrr.com/startup/streamclipping |
 | ClipUtils | n/d | $437 | -1.1% | -28.9% | 5 | 25 | https://trustmrr.com/startup/cliputils |
 | Stalkr | n/d | $319 | +22.2% | +22.2% | 0 | 24 | https://trustmrr.com/startup/stalkr |
 | Dosly․app | n/d | $17 | +65.2% | +65.2% | 0 | 24 | https://trustmrr.com/startup/dosly-app |
-| TikMonitor | n/d | $2,711 | +11.5% | -5.4% | 3 | 23 | https://trustmrr.com/startup/tikmonitor |
-| Bazzly | n/d | $45,955 | +12.5% | +20.4% | 3 | 23 | https://trustmrr.com/startup/bazzly |
-| Mirage | n/d | $158 | +17.3% | +49.2% | 2 | 22 | https://trustmrr.com/startup/mirage |
+| Autoclip | n/d | $27,064 | +15.3% | +11.6% | 11 | 24 | https://trustmrr.com/startup/autoclip |
+| Corey Chiu | n/d | $4,028 | +4.4% | +12.5% | 2 | 23 | https://trustmrr.com/startup/corey-chiu |
 | Maverick Intelligence, Inc. | n/d | $7,084 | +21.4% | +19.7% | 0 | 22 | https://trustmrr.com/startup/maverick-intelligence-inc |
-| RateMyFaceAI | n/d | $280 | +40.0% | n/d | 1 | 22 | https://trustmrr.com/startup/ratemyfaceai |
-| Chess It Up | n/d | $481 | +11.6% | +5.4% | 2 | 21 | https://trustmrr.com/startup/chess-it-up |
+| BookWitch | n/d | $2,606 | +24.9% | -11.4% | 2 | 22 | https://trustmrr.com/startup/bookwitch |
+| Reddit Agency | analytics | $31,938 | +15.7% | +32.3% | 1 | 21 | https://trustmrr.com/startup/reddit-agency |
 | Nutree | n/d | $4,388 | +7.0% | +7.6% | 2 | 21 | https://trustmrr.com/startup/nutree |
 | ColorCraft | n/d | $2,680 | +17.4% | +0.3% | 2 | 20 | https://trustmrr.com/startup/colorcraft |
+| Car Dealer Tracker | n/d | $1,595 | +2.0% | -1.6% | 3 | 20 | https://trustmrr.com/startup/car-dealer-tracker |
 | Private Venture | n/d | $4,166 | -2.0% | +29.1% | 0 | 20 | https://trustmrr.com/startup/the-caribbean-s-ai |
 | Deepnia | n/d | $623 | +24.5% | +5.2% | 1 | 20 | https://trustmrr.com/startup/deepnia |
-| Natively AI | n/d | $14,230 | +11.2% | +6.3% | 4 | 20 | https://trustmrr.com/startup/natively-ai |
 | GETebook.ai | n/d | $8,115 | n/d | n/d | 3 | 19 | https://trustmrr.com/startup/getebook-ai |
-| InsideJobs.tech | n/d | $219 | +16.2% | +17.4% | 0 | 19 | https://trustmrr.com/startup/insidejobs-tech |
+| Practiceme | n/d | $3,297 | +7.9% | +14.1% | 1 | 19 | https://trustmrr.com/startup/practiceme |
+| InsideJobs.tech | n/d | $219 | +16.4% | +17.7% | 0 | 19 | https://trustmrr.com/startup/insidejobs-tech |
 | Talanoa | n/d | $321 | +3.9% | +6.4% | 2 | 19 | https://trustmrr.com/startup/talanoa |
-| Private Venture | n/d | $86 | +32.9% | +58.8% | 0 | 19 | https://trustmrr.com/startup/vodmora |
-| Chessigma | games | $14,132 | +10.7% | -12.7% | 21 | 18 | https://trustmrr.com/startup/chessigma |
-| Khosmos | fintech | $25,693 | +9.3% | +10.7% | 3 | 18 | https://trustmrr.com/startup/khosmos |
+| Launch Llama Tools | n/d | $1,956 | +26.5% | +11.9% | 0 | 19 | https://trustmrr.com/startup/launch-llama-tools |
+| Private Venture | n/d | $86 | +33.0% | +59.0% | 0 | 19 | https://trustmrr.com/startup/vodmora |
+| TruckerDB | n/d | $1,633 | +13.9% | +17.2% | 0 | 18 | https://trustmrr.com/startup/truckerdb |
 | seadanse | n/d | $523 | +43.9% | -43.3% | 0 | 18 | https://trustmrr.com/startup/seadanse |
 | CookieEditor | n/d | $10 | +40.9% | +41.2% | 0 | 18 | https://trustmrr.com/startup/cookieeditor |
 | The Stealthiest of Ventures | n/d | $26,866 | +13.8% | -23.3% | 16 | 18 | https://trustmrr.com/startup/aleksandersivertsen |
-| ZebraSnap | n/d | $1,307 | +10.9% | +9.9% | 1 | 18 | https://trustmrr.com/startup/zebrasnap |
+| Mirage | n/d | $158 | +17.3% | +60.0% | 0 | 17 | https://trustmrr.com/startup/mirage |
 | Get Youtube Transcript | n/d | $170 | +20.6% | +20.6% | 3 | 17 | https://trustmrr.com/startup/get-youtube-transcript |
+| runime | n/d | $1,180 | +11.3% | +9.4% | 1 | 17 | https://trustmrr.com/startup/runime |
 | Anonymous Startup | n/d | $11,904 | +5.1% | n/d | 8 | 16 | https://trustmrr.com/startup/anonymous-startup-30 |
 | Stealth Company | sales | $19,905 | +14.2% | +11.1% | 2 | 16 | https://trustmrr.com/startup/ai-dm-setter |
 | Transcribe.so | n/d | $83 | +80.4% | +10.1% | 0 | 16 | https://trustmrr.com/startup/transcribe-so |
 | LN Web SaaS | n/d | $30 | +200.0% | n/d | 0 | 16 | https://trustmrr.com/startup/lndev |
-| Lowdeo | n/d | $1,471 | +3.5% | +3.0% | 2 | 16 | https://trustmrr.com/startup/lowdeo |
-| Practiceme | n/d | $3,270 | +7.5% | +16.5% | 0 | 15 | https://trustmrr.com/startup/practiceme |
 | Private Enterprise | n/d | $27,802 | n/d | n/d | 36 | 15 | https://trustmrr.com/startup/startup-f3f1223a4583 |
 | Lurq By PeopleFinder | n/d | $4,072 | +13.5% | +4.6% | 1 | 15 | https://trustmrr.com/startup/peoplefinder |
 | DSA Trainer | n/d | $106 | +6.0% | +85.3% | 0 | 15 | https://trustmrr.com/startup/dsa-trainer |
-| Steps: Workout & Pedometer | n/d | $567 | +1.9% | +0.6% | 2 | 14 | https://trustmrr.com/startup/steps-workout-pedometer |
 | OULANG欧浪 | n/d | $217 | +12.9% | +12.9% | 0 | 14 | https://trustmrr.com/startup/oulang |
 | React Bits Pro | developer-tools | $888 | +3.4% | +0.9% | 2 | 14 | https://trustmrr.com/startup/react-bits-pro |
 | Lumeo | n/d | $12 | -1.3% | +48.3% | 0 | 14 | https://trustmrr.com/startup/lumeo |
 | Peekuin - Followings Tracker | n/d | $911 | +3.9% | -16.5% | 2 | 14 | https://trustmrr.com/startup/peekuin-followings-tracker |
 | ChamsDel Online LLC | n/d | $34 | +0.0% | +67.3% | 0 | 14 | https://trustmrr.com/startup/chamsdel-online-llc |
-| Artplayer | n/d | $266 | +20.4% | -0.4% | 1 | 14 | https://trustmrr.com/startup/artplayer |
+| GPS Map Camera – Geotag Photos | n/d | $211 | +1.9% | +1.5% | 2 | 14 | https://trustmrr.com/startup/gps-map-camera |
 | pdfs.build | n/d | $205 | +7.9% | +15.2% | 0 | 14 | https://trustmrr.com/startup/pdfs-build |
 | Scowld - AI Voice Companion | n/d | $8 | +0.0% | +77.0% | 0 | 14 | https://trustmrr.com/startup/scowld |
-| BookWitch | n/d | $2,485 | +20.5% | -20.7% | 1 | 14 | https://trustmrr.com/startup/bookwitch |
 | Antwork | n/d | $617 | +34.7% | +0.4% | 0 | 14 | https://trustmrr.com/startup/antwork |
 | Unnamed Company | n/d | $30,991 | +2.4% | +3.7% | 3 | 13 | https://trustmrr.com/startup/mobile-app-5 |
-| PHOTO AI STUDIO | design-tools | $2,741 | -3.4% | +10.3% | 1 | 13 | https://trustmrr.com/startup/photo-ai-studio |
 | Stealth Company | n/d | $31,809 | +3.3% | +3.2% | 3 | 13 | https://trustmrr.com/startup/popular-link-in-bio |
 | Stylegenai | n/d | $1,400 | +1.2% | -3.3% | 2 | 13 | https://trustmrr.com/startup/stylegenai |
-| SwiftSole | ecommerce | $5,381 | +12.3% | +2.2% | 1 | 13 | https://trustmrr.com/startup/swiftsole-development-llc-zafar-habib-mbr |
-| Car Dealer Tracker | n/d | $1,572 | +0.7% | -2.9% | 2 | 13 | https://trustmrr.com/startup/car-dealer-tracker |
 | DeadBolt | n/d | $108 | +25.4% | +24.2% | 1 | 13 | https://trustmrr.com/startup/deadbolt |
 | TrendStory | n/d | $87,681 | +26.3% | +22.1% | 11 | 13 | https://trustmrr.com/startup/trendstory |
-| Jiro Build | n/d | $501 | +1.0% | -6.2% | 2 | 13 | https://trustmrr.com/startup/jiro-build |
+| AE-intelligence | productivity | $32,165 | +2.3% | -1.0% | 3 | 12 | https://trustmrr.com/startup/ae-intelligence |
+| Audn.AI | security | $47,160 | +6.6% | +7.0% | 2 | 12 | https://trustmrr.com/startup/audn-ai |
 | CaptureFlow | n/d | $4,182 | n/d | n/d | 2 | 12 | https://trustmrr.com/startup/captureflow |
-| GradientForge | n/d | $234 | +10.7% | +11.6% | 0 | 12 | https://trustmrr.com/startup/gradientforge |
+| GradientForge | n/d | $233 | +10.2% | +11.4% | 0 | 12 | https://trustmrr.com/startup/gradientforge |
 | RapidNative | n/d | $5,392 | n/d | n/d | 2 | 12 | https://trustmrr.com/startup/shaper-studio-inc |
 | Private Enterprise | n/d | $45 | +28.4% | +28.4% | 0 | 12 | https://trustmrr.com/startup/tonecraftr |
 | ScoutHub | n/d | $1,553 | -70.7% | -3015.3% | 2 | 12 | https://trustmrr.com/startup/scouthub |
+| PeptIQ | health-fitness | $15,530 | +1.8% | +1.1% | 3 | 12 | https://trustmrr.com/startup/peptiq |
 | TraderSpy | n/d | $376 | n/d | n/d | 2 | 12 | https://trustmrr.com/startup/traderspy |
+| own.page | n/d | $448 | +3.5% | +4.6% | 1 | 11 | https://trustmrr.com/startup/own-page |
+| Hidden Business | n/d | $10,252 | +45.4% | -37.4% | 0 | 11 | https://trustmrr.com/startup/redlift |
 | VideoDubber.ai | n/d | $502 | +3.9% | +12.8% | 0 | 11 | https://trustmrr.com/startup/videodubber-ai |
 | Wizlogo | n/d | $2,838 | +4.3% | +12.6% | 0 | 11 | https://trustmrr.com/startup/wizlogo |
+| Apiframe | developer-tools | $28,130 | +0.5% | +7.1% | 2 | 11 | https://trustmrr.com/startup/apiframe |
 | Mock Chats | n/d | $208 | +11.2% | -3.5% | 1 | 11 | https://trustmrr.com/startup/mock-chats |
+| NinjaPoster | n/d | $1,253 | +2.5% | +13.9% | 0 | 11 | https://trustmrr.com/startup/ninjaposter |
 | VERM LAB | n/d | $98 | +50.4% | n/d | 1 | 11 | https://trustmrr.com/startup/verm-lab |
-| Venue visitor patterns worldwide - API platform | n/d | $10,436 | +3.5% | +3.4% | 2 | 10 | https://trustmrr.com/startup/private-location-intelligence-api-platform |
-| Reddit Agency | analytics | $28,688 | +3.9% | +20.5% | 0 | 10 | https://trustmrr.com/startup/reddit-agency |
+| Comp AI | ai | $24,101 | +8.6% | -6.4% | 2 | 10 | https://trustmrr.com/startup/comp-ai |
 | Veline AI | n/d | $43 | +0.0% | +37.5% | 0 | 10 | https://trustmrr.com/startup/fairy-ltd |
 | CitoHR | n/d | $90 | +0.8% | +35.5% | 0 | 10 | https://trustmrr.com/startup/citohr |
-| NinjaPoster | n/d | $1,253 | -0.6% | +5.7% | 1 | 10 | https://trustmrr.com/startup/ninjaposter |
+| Aarivi | n/d | $1,410 | +2.8% | +12.5% | 0 | 10 | https://trustmrr.com/startup/aarivi |
 | Lyro | n/d | $4,574 | +8.3% | -0.5% | 1 | 10 | https://trustmrr.com/startup/lyro |
 | DevOps Daily | n/d | $125 | +13.6% | +28.4% | 0 | 10 | https://trustmrr.com/startup/devops-daily |
+| AIRIX | n/d | $922 | +4.1% | +12.6% | 0 | 10 | https://trustmrr.com/startup/airix |
 | Futurepost | n/d | $232 | +20.8% | +2.3% | 0 | 10 | https://trustmrr.com/startup/futurepost |
-| DirectRoles | recruiting | $57,542 | +41.6% | -5.3% | 15 | 10 | https://trustmrr.com/startup/directroles |
-| Stealth Venture | n/d | $13,179 | +7.5% | +8.1% | 1 | 9 | https://trustmrr.com/startup/bottled |
-| Corey Chiu | n/d | $3,960 | -0.9% | +3.4% | 1 | 9 | https://trustmrr.com/startup/corey-chiu |
+| DirectRoles | recruiting | $58,994 | +35.6% | -18.5% | 16 | 10 | https://trustmrr.com/startup/directroles |
 | TrustMRR | marketplace | $16,489 | +22.2% | +9.7% | 0 | 9 | https://trustmrr.com/startup/trustmrr |
 | Anonymous Startup | n/d | $12,832 | +6.8% | -1.1% | 2 | 9 | https://trustmrr.com/startup/anonymous-startup-40 |
 | SnaptheKnot | n/d | $236 | +7.2% | +8.1% | 0 | 9 | https://trustmrr.com/startup/snaptheknot |
-| Aarivi | n/d | $1,435 | +1.9% | +11.5% | 0 | 9 | https://trustmrr.com/startup/aarivi |
+| Brawler | health-fitness | $32,630 | +4.6% | +0.4% | 2 | 9 | https://trustmrr.com/startup/brawler |
+| Scouting Stats AI | n/d | $3,725 | +4.6% | +1.5% | 1 | 9 | https://trustmrr.com/startup/scouting-stats-ai |
 | GRAIL Collectibles | n/d | $102 | +8.9% | +18.6% | 1 | 9 | https://trustmrr.com/startup/grail-collectibles-llc |
-| AE-intelligence | productivity | $31,759 | +1.2% | -2.2% | 2 | 8 | https://trustmrr.com/startup/ae-intelligence |
 | dayonelead | n/d | $843 | +0.0% | +11.4% | 0 | 8 | https://trustmrr.com/startup/dayonelead |
 | Francopass | n/d | $1,956 | +5.4% | -9.0% | 1 | 8 | https://trustmrr.com/startup/francopass |
-| Kome | n/d | $1,316 | -0.8% | +2.6% | 1 | 8 | https://trustmrr.com/startup/kome |
 | MyFeedIn | n/d | $1,286 | +2.2% | +0.9% | 1 | 8 | https://trustmrr.com/startup/myfeedin |
-| Pushouse | n/d | $28,198 | +1.9% | +8.0% | 1 | 8 | https://trustmrr.com/startup/pushouse |
 | Envmanager | n/d | $60 | +17.6% | +17.6% | 0 | 8 | https://trustmrr.com/startup/envmanager |
-| Stealth Company | n/d | $7,023 | +10.0% | +5.5% | 0 | 8 | https://trustmrr.com/startup/innovative-study-platform |
-| PeptIQ | health-fitness | $15,410 | +0.6% | -0.6% | 2 | 8 | https://trustmrr.com/startup/peptiq |
+| AbMaxx | health-fitness | $26,756 | n/d | n/d | 2 | 8 | https://trustmrr.com/startup/abmaxx |
+| Orbitagents | n/d | $2,432 | -10.0% | +11.7% | 0 | 8 | https://trustmrr.com/startup/orbitagents |
 | Sbl | sales | $10,461 | -63.4% | -57.6% | 2 | 8 | https://trustmrr.com/startup/sbl |
-| Launch Llama Tools | n/d | $1,956 | +18.9% | -25.9% | 0 | 8 | https://trustmrr.com/startup/launch-llama-tools |
 | Babelbot | n/d | $719 | +11.5% | +5.4% | 0 | 8 | https://trustmrr.com/startup/babelbot |
 | Databuddy Analytics, Inc. | n/d | $3,115 | +9.1% | +6.9% | 0 | 8 | https://trustmrr.com/startup/databuddy-analytics-inc |
 | Commentions - Automated Comments with Mentions | n/d | $489 | +0.0% | +10.8% | 0 | 8 | https://trustmrr.com/startup/commentions-automated-comments-with-mentions |
-| Private Venture | no-code | $25,829 | +3.6% | -7.5% | 2 | 8 | https://trustmrr.com/startup/mausbot |
 | CossyVita | n/d | $33 | +17.3% | -3.7% | 2 | 8 | https://trustmrr.com/startup/cossyvita |
-| Stealth Company | n/d | $28,016 | +5.6% | +7.4% | 1 | 8 | https://trustmrr.com/startup/stealth-company-16 |
 | Agent Media | n/d | $2,529 | +18.7% | +1.3% | 0 | 8 | https://trustmrr.com/startup/veloris-llc |
 | GPTHumanizer | n/d | $198 | +5.0% | n/d | 3 | 8 | https://trustmrr.com/startup/gpt-humanizer |
 | Banalo business | n/d | $41 | +34.4% | +7.6% | 0 | 8 | https://trustmrr.com/startup/banalo-business |
-| runime | n/d | $1,160 | +9.4% | +5.5% | 0 | 8 | https://trustmrr.com/startup/runime |
+| CallCloud | sales | $40,601 | +9.5% | +4.0% | 1 | 8 | https://trustmrr.com/startup/callcloud |
+| Stealth Venture | n/d | $13,104 | +9.0% | +12.1% | 0 | 7 | https://trustmrr.com/startup/bottled |
 | ChatSEO | n/d | $39,873 | +8.5% | +3.1% | 1 | 7 | https://trustmrr.com/startup/chatseo |
 | Crawlly AI | n/d | $180 | +0.0% | +24.4% | 0 | 7 | https://trustmrr.com/startup/crawlly-ai |
-| Postiz | ai | $536,178 | +6.5% | +0.7% | 4 | 7 | https://trustmrr.com/startup/postiz |
+| Khosmos | fintech | $25,708 | +9.6% | +10.6% | 0 | 7 | https://trustmrr.com/startup/khosmos |
+| Postiz | ai | $539,700 | +6.0% | +0.1% | 5 | 7 | https://trustmrr.com/startup/postiz |
 | Unnamed Company | n/d | $2,231 | +6.2% | +7.0% | 0 | 7 | https://trustmrr.com/startup/photta |
 | SimpleTI | n/d | $65 | +10.7% | +20.0% | 0 | 7 | https://trustmrr.com/startup/simpleti |
 | Kymos | n/d | $32 | +19.9% | +12.4% | 0 | 7 | https://trustmrr.com/startup/kymos |
 | Truyện song ngữ Anh Việt, có audio để nghe | n/d | $9 | +11.8% | +17.8% | 0 | 7 | https://trustmrr.com/startup/truy-n-song-ng-anh-vi-t-c-audio-nghe |
 | FluoTest | n/d | $76 | +16.1% | +16.0% | 0 | 7 | https://trustmrr.com/startup/fluotest |
 | Anonymous Startup | n/d | $4,938 | +17.7% | -9.3% | 0 | 7 | https://trustmrr.com/startup/aisaaswebsitebygefei |
-| Scalereach.ai | n/d | $6,475 | -2.7% | +0.9% | 1 | 7 | https://trustmrr.com/startup/scalereach |
+| ZebraSnap | n/d | $1,307 | +10.9% | +3.5% | 0 | 7 | https://trustmrr.com/startup/zebrasnap |
 | PrayerFirst | n/d | $40 | +8.9% | +21.4% | 0 | 7 | https://trustmrr.com/startup/prayerfirst |
-| RewritePal | n/d | $66 | +8.2% | +18.6% | 0 | 7 | https://trustmrr.com/startup/rewritepal |
 | Anonymous Startup | n/d | $38,783 | -4.7% | +14.6% | 0 | 6 | https://trustmrr.com/startup/b2c-makeup-app |
-| Conductor | developer-tools | $55,628 | +4.6% | +2.9% | 3 | 6 | https://trustmrr.com/startup/conductor |
 | CueTheScene | n/d | $1,981 | n/d | n/d | 1 | 6 | https://trustmrr.com/startup/cuethescene |
 | Easy App Reports by Beyond Analytics | n/d | $2,925 | +0.0% | +7.9% | 0 | 6 | https://trustmrr.com/startup/easy-app-reports-by-beyond-analytics |
+| OpenTweet | n/d | $4,718 | +4.7% | +6.5% | 0 | 6 | https://trustmrr.com/startup/opentweet |
 | Stealth Company | n/d | $41,430 | +7.6% | +10.6% | 0 | 6 | https://trustmrr.com/startup/stealth-company-10 |
 | Stealth Company | utilities | $4,839 | +0.0% | -1.2% | 1 | 6 | https://trustmrr.com/startup/stealth-company-2 |
-| Apiframe | developer-tools | $27,906 | -0.3% | +6.5% | 1 | 6 | https://trustmrr.com/startup/apiframe |
+| Voxdub | n/d | $1,183 | -4.7% | -2.2% | 1 | 6 | https://trustmrr.com/startup/voxdub |
 | BreadSync | n/d | $4,164 | +0.0% | -13.4% | 1 | 6 | https://trustmrr.com/startup/breadsync |
 | Dooken | n/d | $2,295 | -3.6% | -2.7% | 1 | 6 | https://trustmrr.com/startup/dooken |
 | XreplyAI | n/d | $421 | +0.0% | +8.7% | 0 | 6 | https://trustmrr.com/startup/xreplyai-1 |
 | InterviewOra : AI interview Copilot | n/d | $340 | -5.3% | -10.9% | 1 | 6 | https://trustmrr.com/startup/interviewora |
 | Sopravo | n/d | $13 | -0.3% | +20.1% | 0 | 6 | https://trustmrr.com/startup/sopravo |
-| SalesShortcut Inc. | n/d | $1,550 | +0.0% | -19.2% | 1 | 6 | https://trustmrr.com/startup/salesshortcut-inc |
+| Linkie | n/d | $437 | -6.2% | -15.1% | 1 | 6 | https://trustmrr.com/startup/linkie |
 | NoteWall-Never Forget Things | n/d | $161 | +17.7% | +12.1% | 0 | 6 | https://trustmrr.com/startup/notewall-never-forget-things |
 | Anonymous Startup | travel | $22,729 | +0.3% | +4.4% | 1 | 6 | https://trustmrr.com/startup/flight-award |
-| LeadX | sales | $42,825 | +6.2% | +2.2% | 1 | 6 | https://trustmrr.com/startup/leadx |
-| Welya, Inc. | n/d | $36,106 | +5.2% | +10.2% | 0 | 6 | https://trustmrr.com/startup/welya-inc |
-| Confidential Startup | recruiting | $4,370 | -0.6% | -2.7% | 1 | 6 | https://trustmrr.com/startup/confidential-startup-71 |
+| Artplayer | n/d | $266 | +15.7% | -10.0% | 0 | 6 | https://trustmrr.com/startup/artplayer |
 | pawr | n/d | $92 | +35.2% | -35.5% | 0 | 6 | https://trustmrr.com/startup/pawr |
+| Redak | n/d | $21,721 | +7.7% | -15.7% | 1 | 6 | https://trustmrr.com/startup/redak |
 | Refs | n/d | $616 | n/d | n/d | 1 | 6 | https://trustmrr.com/startup/refs |
 | SnapCount.app | n/d | $141 | -0.1% | +21.6% | 0 | 6 | https://trustmrr.com/startup/snapcount-app |
-| Advise.so | ai | $21,196 | +4.1% | +9.4% | 0 | 5 | https://trustmrr.com/startup/advise-so |
+| Advise.so | ai | $21,113 | +4.2% | +8.6% | 0 | 5 | https://trustmrr.com/startup/advise-so |
 | Catch a Monster Hub | n/d | $34 | -14.3% | +16.8% | 0 | 5 | https://trustmrr.com/startup/catch-a-monster-hub |
 | Catering Funnels | n/d | $4,386 | +11.6% | -11.8% | 0 | 5 | https://trustmrr.com/startup/catering-funnels |
-| Comp AI | ai | $23,094 | +4.0% | -10.9% | 1 | 5 | https://trustmrr.com/startup/comp-ai |
 | HSKLord | n/d | $282 | +4.5% | +4.6% | 0 | 5 | https://trustmrr.com/startup/hsklord |
+| Launch Club | marketing | $21,493 | -0.5% | +11.7% | 0 | 5 | https://trustmrr.com/startup/launch-club |
 | MimikFlow | n/d | $11,983 | +21.8% | n/d | 0 | 5 | https://trustmrr.com/startup/mimikflow |
+| PHOTO AI STUDIO | design-tools | $2,754 | -3.5% | +6.7% | 0 | 5 | https://trustmrr.com/startup/photo-ai-studio |
+| Pushouse | n/d | $28,215 | +2.2% | +9.9% | 0 | 5 | https://trustmrr.com/startup/pushouse |
 | ReddGrow AI | n/d | $6,868 | +5.2% | +4.4% | 0 | 5 | https://trustmrr.com/startup/reddgrow-ai |
 | Anonymous Startup | education | $55,977 | +6.2% | -0.9% | 3 | 5 | https://trustmrr.com/startup/shadow-co |
 | Unnamed Company | n/d | $44,198 | +1.5% | +10.3% | 0 | 5 | https://trustmrr.com/startup/unnamed-company-21 |
@@ -333,116 +327,125 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Mentor Folio | n/d | $61 | n/d | n/d | 2 | 5 | https://trustmrr.com/startup/mentor-folio |
 | UPCgen.com | n/d | $94 | +10.6% | +10.6% | 0 | 5 | https://trustmrr.com/startup/upcgen-com |
 | Gymnastics Tools 🤸🏻‍♀️ | n/d | $150 | +15.4% | n/d | 1 | 5 | https://trustmrr.com/startup/gymnastics-tools |
+| OmegleWeb | community | $42,214 | -5.5% | +2.7% | 1 | 5 | https://trustmrr.com/startup/omegleweb |
 | Orion AI Solutions Inc. | sales | $26,733 | -12.1% | +2.5% | 1 | 5 | https://trustmrr.com/startup/orion-ai-solutions-inc |
-| Brawler | health-fitness | $32,415 | +4.8% | +0.9% | 1 | 5 | https://trustmrr.com/startup/brawler |
+| Stealth Company | n/d | $6,954 | +7.9% | +2.3% | 0 | 5 | https://trustmrr.com/startup/innovative-study-platform |
 | WP CRITIQUE | customer-support | $251 | +4.5% | +4.8% | 0 | 5 | https://trustmrr.com/startup/wp-critique |
-| AIRIX | n/d | $925 | +4.2% | +4.9% | 0 | 5 | https://trustmrr.com/startup/airix |
-| Audn.AI | security | $46,141 | +2.0% | +0.1% | 1 | 4 | https://trustmrr.com/startup/audn-ai |
+| RewritePal | n/d | $66 | +8.2% | +11.5% | 0 | 5 | https://trustmrr.com/startup/rewritepal |
+| Lowdeo | n/d | $1,469 | +3.6% | +5.0% | 0 | 5 | https://trustmrr.com/startup/lowdeo |
+| Calendesk | productivity | $21,212 | -0.2% | -1.0% | 1 | 4 | https://trustmrr.com/startup/calendesk |
+| ConvertLabs | saas | $27,293 | -0.7% | +0.9% | 1 | 4 | https://trustmrr.com/startup/convertlabs |
+| Indexsy | saas | $36,608 | +2.8% | -7.2% | 1 | 4 | https://trustmrr.com/startup/indexsy-consulting-ltd |
 | Loyeo | n/d | $216 | +9.8% | -29.2% | 0 | 4 | https://trustmrr.com/startup/loyeo |
-| My X project 2 | ai | $16,167 | -3.8% | -3.1% | 1 | 4 | https://trustmrr.com/startup/my-x-project-2 |
-| Project A | entertainment | $68,378 | +5.3% | -1.7% | 2 | 4 | https://trustmrr.com/startup/project-a |
 | Stealth Venture | n/d | $40,094 | +0.1% | +9.9% | 0 | 4 | https://trustmrr.com/startup/thumbnailcreator-com |
 | Tribe Social | community | $28,271 | +0.0% | +0.0% | 1 | 4 | https://trustmrr.com/startup/tribe-social |
+| uhoh.com | customer-support | $42,896 | -14.9% | -19.1% | 1 | 4 | https://trustmrr.com/startup/uhoh-com |
+| WaLead AI | customer-support | $31,243 | +1.8% | -1.7% | 1 | 4 | https://trustmrr.com/startup/walead-ai |
 | Private Enterprise | n/d | $13 | +8.2% | +8.8% | 0 | 4 | https://trustmrr.com/startup/independent-games-company |
 | Dawnce | n/d | $394 | +9.3% | -7.9% | 0 | 4 | https://trustmrr.com/startup/dawnce |
 | Signupkit | n/d | $233 | +9.4% | -29.8% | 0 | 4 | https://trustmrr.com/startup/signupkit |
-| AbMaxx | health-fitness | $26,452 | n/d | n/d | 1 | 4 | https://trustmrr.com/startup/abmaxx |
 | SmartCondo | iot-hardware | $708 | +8.9% | -2.9% | 0 | 4 | https://trustmrr.com/startup/smartcondo |
-| CreativeClaw | design-tools | $13,760 | -4.8% | -2.7% | 1 | 4 | https://trustmrr.com/startup/creativeclaw |
+| White Glove Content | social-media | $45,407 | -10.5% | -4.6% | 1 | 4 | https://trustmrr.com/startup/white-glove-content |
 | mobile app | n/d | $18,220 | +1.7% | -2.2% | 1 | 4 | https://trustmrr.com/startup/mobile-app-6 |
 | reportmaker.ai | n/d | $30 | -14.7% | +15.3% | 0 | 4 | https://trustmrr.com/startup/reportmaker-ai |
+| Welya, Inc. | n/d | $35,999 | +2.6% | +8.4% | 0 | 4 | https://trustmrr.com/startup/welya-inc |
+| Private Enterprise | n/d | $13,636 | -1.3% | -4.1% | 1 | 4 | https://trustmrr.com/startup/private-enterprise-64 |
+| INXANITY Labs — Browser Gaming & AI Modding Platform | n/d | $527 | -3.7% | +6.3% | 0 | 4 | https://trustmrr.com/startup/inxanity-labs |
+| Scalereach.ai | n/d | $6,433 | -0.5% | +5.4% | 0 | 4 | https://trustmrr.com/startup/scalereach |
 | Monkei, LLC | community | $27,039 | +2.0% | -1.7% | 1 | 4 | https://trustmrr.com/startup/monkei |
-| IloveMP4 | n/d | $168 | +8.6% | +5.1% | 0 | 3 | https://trustmrr.com/startup/ilovemp4 |
+| Deeplead.io | n/d | $37,949 | +1.0% | -3.8% | 1 | 4 | https://trustmrr.com/startup/deeplead-io |
 | KI Weekly | news-magazines | $57 | -1.1% | +9.7% | 0 | 3 | https://trustmrr.com/startup/ki-weekly |
-| SoldComps | real-estate | $28,854 | +4.0% | +5.3% | 0 | 3 | https://trustmrr.com/startup/soldcomps |
+| Venue visitor patterns worldwide - API platform | n/d | $10,465 | +4.5% | +5.4% | 0 | 3 | https://trustmrr.com/startup/private-location-intelligence-api-platform |
+| SoldComps | real-estate | $28,951 | +4.2% | +5.2% | 0 | 3 | https://trustmrr.com/startup/soldcomps |
 | Finanças AI | n/d | $21 | -0.2% | +12.1% | 0 | 3 | https://trustmrr.com/startup/finan-as-ai |
 | Boothie: AI Photo Editor | n/d | $72,349 | +9.7% | -10.9% | 1 | 3 | https://trustmrr.com/startup/boothie |
 | Embers | n/d | $692 | +7.7% | -37.0% | 0 | 3 | https://trustmrr.com/startup/embers |
-| Ramen Club | education | $11,980 | -0.3% | +7.1% | 0 | 3 | https://trustmrr.com/startup/ramen-club |
-| AiSDR INC. | ai | $163,834 | +0.5% | +5.7% | 1 | 3 | https://trustmrr.com/startup/aisdr-inc |
-| CallCloud | sales | $39,465 | +6.8% | +2.6% | 0 | 3 | https://trustmrr.com/startup/callcloud |
-| Clawdi | customer-support | $1,780 | +0.4% | +4.1% | 0 | 3 | https://trustmrr.com/startup/clawdi |
-| AEO Engine | ai | $192,113 | -0.8% | -1.4% | 1 | 2 | https://trustmrr.com/startup/aeo-engine |
-| Codédex | ai | $78,377 | -0.4% | -0.1% | 1 | 2 | https://trustmrr.com/startup/codedex |
+| Ramen Club | education | $11,954 | -0.2% | +7.5% | 0 | 3 | https://trustmrr.com/startup/ramen-club |
+| Natively AI | n/d | $14,263 | +9.1% | +2.1% | 0 | 3 | https://trustmrr.com/startup/natively-ai |
+| 1Lookup | saas | $254,327 | +2.1% | +4.0% | 1 | 2 | https://trustmrr.com/startup/1lookup |
+| Chessigma | games | $14,172 | +9.9% | -11.7% | 0 | 2 | https://trustmrr.com/startup/chessigma |
 | InstaGroups | n/d | $37 | -19.8% | -1.7% | 1 | 2 | https://trustmrr.com/startup/instagroups |
 | Legendsverse | n/d | $517 | +2.3% | +1.0% | 0 | 2 | https://trustmrr.com/startup/legendsverse |
+| My X project 2 | ai | $16,107 | +0.0% | +4.7% | 0 | 2 | https://trustmrr.com/startup/my-x-project-2 |
 | myChef | n/d | $1 | n/d | n/d | 1 | 2 | https://trustmrr.com/startup/mychef |
 | Neo-hypotheque | n/d | $95 | n/d | n/d | 1 | 2 | https://trustmrr.com/startup/neo-hypotheque |
 | Next Level Builders | n/d | $795 | +5.2% | -0.1% | 0 | 2 | https://trustmrr.com/startup/next-level-builders |
 | Notionlytics | n/d | $36,611 | +3.4% | +3.4% | 0 | 2 | https://trustmrr.com/startup/notionlytics |
-| Rank Prompt | n/d | $55,932 | +2.2% | +2.3% | 1 | 2 | https://trustmrr.com/startup/rank-prompt |
 | SEO STACK | analytics | $22,492 | +1.1% | +3.4% | 0 | 2 | https://trustmrr.com/startup/seo-stack |
-| SEOBOT | ai | $27,412 | -3.0% | +3.7% | 0 | 2 | https://trustmrr.com/startup/seobot |
-| Simple Analytics | saas | $36,893 | +1.5% | +3.5% | 0 | 2 | https://trustmrr.com/startup/simple-analytics |
-| Upscale System LLC | productivity | $117,773 | +0.8% | +12.2% | 0 | 2 | https://trustmrr.com/startup/upscale-system-llc |
+| Simple Analytics | saas | $36,893 | +1.6% | +3.6% | 0 | 2 | https://trustmrr.com/startup/simple-analytics |
+| SwiftSole | ecommerce | $5,401 | +5.3% | -14.9% | 0 | 2 | https://trustmrr.com/startup/swiftsole-development-llc-zafar-habib-mbr |
 | WidGeek | n/d | $162 | -3.7% | -4.3% | 1 | 2 | https://trustmrr.com/startup/widgeek |
 | ZEMITH.COM | n/d | $2,335 | +2.0% | +1.1% | 0 | 2 | https://trustmrr.com/startup/zemith-com |
 | Insight Social | n/d | $58 | n/d | n/d | 1 | 2 | https://trustmrr.com/startup/insight-social |
 | GAIA | n/d | $145 | n/d | n/d | 1 | 2 | https://trustmrr.com/startup/gaia |
 | Vantage EA | n/d | $37 | n/d | n/d | 1 | 2 | https://trustmrr.com/startup/vantage-ea |
-| 20-0 | n/d | $885 | -0.6% | +3.2% | 0 | 2 | https://trustmrr.com/startup/20-0 |
-| Nonyxa | n/d | $167 | -6.1% | -15.2% | 1 | 2 | https://trustmrr.com/startup/nonyxa |
+| 20-0 | n/d | $885 | +0.0% | +3.3% | 0 | 2 | https://trustmrr.com/startup/20-0 |
+| AI MONEY GROUP | education | $8,780 | -0.3% | +2.2% | 0 | 2 | https://trustmrr.com/startup/ai-money-group |
 | Postana | n/d | $185 | n/d | n/d | 1 | 2 | https://trustmrr.com/startup/postana |
 | Supervisor | n/d | $66 | -0.5% | -134.6% | 1 | 2 | https://trustmrr.com/startup/supervisor |
 | Log Anything | n/d | $50 | n/d | n/d | 1 | 2 | https://trustmrr.com/startup/log-anything |
 | unfair.so | social-media | $32,570 | +2.3% | +3.2% | 0 | 2 | https://trustmrr.com/startup/unfair |
 | Hosted Status Page | n/d | $157 | n/d | n/d | 1 | 2 | https://trustmrr.com/startup/hosted-status-page |
 | Zemly | n/d | $10 | n/d | n/d | 1 | 2 | https://trustmrr.com/startup/zemly |
+| Stealth Company | mobile-apps | $104,893 | +2.2% | +0.2% | 1 | 2 | https://trustmrr.com/startup/stealth-company-53 |
 | Hidden Business | n/d | $29,600 | -2.5% | +5.4% | 0 | 2 | https://trustmrr.com/startup/hidden-business-33 |
-| Windmill Growth, LLC | marketing | $109,546 | -2.6% | -0.0% | 1 | 2 | https://trustmrr.com/startup/windmill-growth-llc |
-| Poket - Photobooth & Polaroid | n/d | $115 | -7.7% | -3.9% | 1 | 2 | https://trustmrr.com/startup/poket-photobooth-polaroid |
-| Domer AI | n/d | $78 | -11.3% | -40.6% | 1 | 2 | https://trustmrr.com/startup/domer-ai |
+| LeadX | sales | $42,825 | +6.2% | +2.2% | 0 | 2 | https://trustmrr.com/startup/leadx |
 | Reoogle | n/d | $95 | n/d | n/d | 1 | 2 | https://trustmrr.com/startup/reoogle |
-| GPS Map Camera – Geotag Photos | n/d | $195 | -9.4% | -15.8% | 1 | 2 | https://trustmrr.com/startup/gps-map-camera |
 | Pleadwise LLC | n/d | $88 | n/d | n/d | 1 | 2 | https://trustmrr.com/startup/pleadwise-llc |
+| Kolbo.AI | design-tools | $55,199 | +1.9% | -1.0% | 1 | 2 | https://trustmrr.com/startup/kolbo-ai |
 | Extypis Writing App | n/d | $77 | +14.7% | -1.9% | 0 | 2 | https://trustmrr.com/startup/extypis-writing-app |
-| Store Stock Checker | n/d | $29,335 | +0.0% | +5.8% | 0 | 2 | https://trustmrr.com/startup/store-stock-checker |
-| Redak | n/d | $21,530 | +9.4% | -17.7% | 0 | 2 | https://trustmrr.com/startup/redak |
 | Stealth Venture | n/d | $967 | +4.0% | -11.7% | 0 | 2 | https://trustmrr.com/startup/startup-bf2caf96bf50 |
-| 1Lookup | saas | $252,855 | +1.8% | +4.3% | 0 | 1 | https://trustmrr.com/startup/1lookup |
+| Clawdi | customer-support | $1,780 | -0.2% | +3.0% | 0 | 2 | https://trustmrr.com/startup/clawdi |
 | Hidden Business | ai | $27,940 | -0.1% | +2.7% | 0 | 1 | https://trustmrr.com/startup/ai-interview-copilot |
-| Stealth Venture | n/d | $38,382 | +3.9% | +0.3% | 0 | 1 | https://trustmrr.com/startup/anonymous-startup-2 |
+| Stealth Venture | n/d | $38,429 | +3.9% | +0.6% | 0 | 1 | https://trustmrr.com/startup/anonymous-startup-2 |
 | Atlas | productivity | $25,722 | -0.1% | +1.3% | 0 | 1 | https://trustmrr.com/startup/atlas |
 | Bustem, Inc | ecommerce | $429,516 | +5.6% | +3.0% | 0 | 1 | https://trustmrr.com/startup/bustem-inc |
 | Catalister | n/d | $4,493 | +1.4% | n/d | 0 | 1 | https://trustmrr.com/startup/catalister |
-| Cometly | ai | $194,476 | +3.1% | +4.3% | 0 | 1 | https://trustmrr.com/startup/cometly |
-| Convitede | n/d | $945 | -2.9% | +1.4% | 0 | 1 | https://trustmrr.com/startup/convitede |
-| Dotmarket.eu - Achat / vente de business web | ecommerce | $10,929 | -2.5% | +1.3% | 0 | 1 | https://trustmrr.com/startup/dotmarket-eu |
-| own.page | n/d | $434 | +1.6% | -1.0% | 0 | 1 | https://trustmrr.com/startup/own-page |
+| Cometly | ai | $193,577 | +2.0% | +2.3% | 0 | 1 | https://trustmrr.com/startup/cometly |
+| Conductor | developer-tools | $55,689 | +3.6% | +1.1% | 0 | 1 | https://trustmrr.com/startup/conductor |
+| Convitede | n/d | $935 | -3.8% | +1.7% | 0 | 1 | https://trustmrr.com/startup/convitede |
+| Fidelatoo | customer-support | $6,939 | +1.6% | -0.9% | 0 | 1 | https://trustmrr.com/startup/fidelatoo |
+| IloveMP4 | n/d | $162 | +5.2% | +0.7% | 0 | 1 | https://trustmrr.com/startup/ilovemp4 |
+| LaDataViz | design-tools | $2,876 | -5.1% | +1.3% | 0 | 1 | https://trustmrr.com/startup/ladataviz |
 | Private Enterprise | n/d | $1,281 | +1.1% | +1.0% | 0 | 1 | https://trustmrr.com/startup/private-enterprise-31 |
+| Rank Prompt | n/d | $56,119 | +2.1% | +1.9% | 0 | 1 | https://trustmrr.com/startup/rank-prompt |
 | SetSmart | productivity | $22,365 | +2.2% | -13.7% | 0 | 1 | https://trustmrr.com/startup/setsmart |
 | Socialcrawl | n/d | $1,061 | +0.1% | +1.0% | 0 | 1 | https://trustmrr.com/startup/socialcrawl |
 | Taja AI | ai | $13,450 | -0.2% | +2.1% | 0 | 1 | https://trustmrr.com/startup/taja-ai |
 | Hidden Business | n/d | $44,913 | +1.1% | +1.2% | 0 | 1 | https://trustmrr.com/startup/top-secret |
-| TranslateMom | n/d | $3,899 | +1.4% | +1.1% | 0 | 1 | https://trustmrr.com/startup/translatemom |
 | Unnamed Company | n/d | $350,548 | -0.5% | +4.9% | 0 | 1 | https://trustmrr.com/startup/unnamed-company |
+| Upscale System LLC | productivity | $111,425 | -4.1% | +8.3% | 0 | 1 | https://trustmrr.com/startup/upscale-system-llc |
 | Writingmate.ai | n/d | $5,625 | -0.4% | +1.6% | 0 | 1 | https://trustmrr.com/startup/writingmate-ai |
 | Your Love Page | n/d | $2,043 | +1.7% | -10.9% | 0 | 1 | https://trustmrr.com/startup/your-love-page |
 | Divvy | n/d | $35 | +7.7% | +0.6% | 0 | 1 | https://trustmrr.com/startup/divvy |
 | Pokédex Checklist | n/d | $333 | +2.8% | -1.7% | 0 | 1 | https://trustmrr.com/startup/pok-dex-checklist |
 | Analyse | n/d | $227 | -3.8% | +1.4% | 0 | 1 | https://trustmrr.com/startup/analyse |
 | Blabla | n/d | $5,593 | -1.0% | +2.1% | 0 | 1 | https://trustmrr.com/startup/blabla |
-| GetMentioned | n/d | $847 | -0.2% | +1.2% | 0 | 1 | https://trustmrr.com/startup/getmentioned |
+| GetMentioned | n/d | $846 | -0.2% | +1.2% | 0 | 1 | https://trustmrr.com/startup/getmentioned |
 | Unnamed Company | mobile-apps | $13,198 | -1.3% | +1.9% | 0 | 1 | https://trustmrr.com/startup/iptv-player-vpn-app-bundle |
 | KICKOFF - LIVESCORE | n/d | $3 | +0.0% | +2.7% | 0 | 1 | https://trustmrr.com/startup/kickoff-livescore |
 | Supabase CMS | n/d | $345 | +0.3% | +0.7% | 0 | 1 | https://trustmrr.com/startup/supabase-cms |
 | Private Venture | n/d | $26,882 | -0.7% | +1.6% | 0 | 1 | https://trustmrr.com/startup/private-venture-60 |
 | LeadShark | sales | $19,260 | -1.9% | +1.2% | 0 | 1 | https://trustmrr.com/startup/leadshark |
+| smartinterview.ai | n/d | $302 | -0.7% | +1.1% | 0 | 1 | https://trustmrr.com/startup/smartinterview-ai |
 | AI Toolbox | utilities | $1,334 | +0.8% | +1.5% | 0 | 1 | https://trustmrr.com/startup/ai-toolbox |
 | Viducer.ai | n/d | $2,999 | +2.2% | -37.2% | 0 | 1 | https://trustmrr.com/startup/viducer-ai |
-| Dataford Inc. | education | $36,483 | -0.2% | +3.3% | 0 | 1 | https://trustmrr.com/startup/dataford-inc |
+| Dataford Inc. | education | $36,173 | -1.4% | +1.3% | 0 | 1 | https://trustmrr.com/startup/dataford-inc |
 | Buma Baby Tracker | n/d | $779 | +2.2% | -6.4% | 0 | 1 | https://trustmrr.com/startup/buma-baby-tracker |
-| Unnamed Company | n/d | $96,581 | +3.2% | +2.9% | 0 | 1 | https://trustmrr.com/startup/unnamed-company-49 |
-| Scouting Stats AI | n/d | $3,689 | +3.2% | -1.6% | 0 | 1 | https://trustmrr.com/startup/scouting-stats-ai |
-| SoundBoost.ai (formerly Diktatorial) | entertainment | $39,327 | +4.1% | -1.9% | 0 | 1 | https://trustmrr.com/startup/soundboost-ai-formerly-diktatorial |
+| Unnamed Company | n/d | $96,722 | +3.3% | +3.4% | 0 | 1 | https://trustmrr.com/startup/unnamed-company-49 |
+| SoundBoost.ai (formerly Diktatorial) | entertainment | $39,120 | +2.9% | -3.1% | 0 | 1 | https://trustmrr.com/startup/soundboost-ai-formerly-diktatorial |
 | June | n/d | $1,007 | +0.0% | +1.0% | 0 | 1 | https://trustmrr.com/startup/june |
-| Gomotion AI | n/d | $61,379 | -3.7% | +5.5% | 0 | 1 | https://trustmrr.com/startup/iker |
-| Heyron | community | $14,978 | -2.6% | +2.6% | 0 | 1 | https://trustmrr.com/startup/heyron |
-| CatalogoHoy | n/d | $647 | +2.7% | -9.2% | 0 | 1 | https://trustmrr.com/startup/catalogohoy |
+| Confidential Startup | recruiting | $4,166 | -0.8% | +2.1% | 0 | 1 | https://trustmrr.com/startup/confidential-startup-71 |
+| Gomotion AI | n/d | $60,758 | -3.4% | +7.5% | 0 | 1 | https://trustmrr.com/startup/iker |
+| Alchie | n/d | $7,921 | -10.0% | +1.0% | 0 | 1 | https://trustmrr.com/startup/alchie |
+| Store Stock Checker | n/d | $29,335 | +0.0% | +1.7% | 0 | 1 | https://trustmrr.com/startup/store-stock-checker |
+| AiSDR INC. | ai | $164,034 | +0.1% | +4.2% | 0 | 1 | https://trustmrr.com/startup/aisdr-inc |
+| Kommander | n/d | $378 | -0.2% | +1.2% | 0 | 1 | https://trustmrr.com/startup/kommander |
 | ADDINVOICES | n/d | $36 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/addinvoices |
 | ADELANTE LTD | customer-support | $16,421 | -5.1% | -6.6% | 0 | 0 | https://trustmrr.com/startup/adelante-ltd |
 | Anonymous Startup | n/d | $20,717 | -4.5% | -4.6% | 0 | 0 | https://trustmrr.com/startup/adlibrary-com-1 |
 | Adspirer | n/d | $54,684 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/adspirer |
+| AEO Engine | ai | $192,113 | +0.0% | +0.2% | 0 | 0 | https://trustmrr.com/startup/aeo-engine |
 | Agentpedia Codes | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/agentpedia-codes |
 | AI Directories | n/d | $373 | -44.6% | -44.6% | 0 | 0 | https://trustmrr.com/startup/ai-directories |
 | Private Venture | n/d | $69,957 | -0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/ai-startup |
@@ -451,12 +454,12 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Anonymous Startup | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/anonymous-startup |
 | Anonymous Startup | n/d | $22,237 | -5.9% | -9.2% | 0 | 0 | https://trustmrr.com/startup/anonymous-startup-20 |
 | Anonymous Startup | n/d | $198,645 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/anonymous-startup-25 |
-| Applausible | n/d | $71 | -0.4% | -4.5% | 0 | 0 | https://trustmrr.com/startup/applausible |
+| Applausible | n/d | $71 | -0.3% | -4.4% | 0 | 0 | https://trustmrr.com/startup/applausible |
 | ApplyAll | productivity | $1,745 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/applyall |
 | Hidden Business | design-tools | $35,332 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/artboard-studio-inc |
 | ATELIER NUAGE | ecommerce | $12,292 | -0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/atelier-nuage |
 | Avenue Ticketing, Inc. | entertainment | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/avenue-ticketing-inc |
-| Avium | n/d | $13,740 | -32.9% | -65.2% | 0 | 0 | https://trustmrr.com/startup/avium |
+| Avium | n/d | $13,740 | -11.3% | -11.3% | 0 | 0 | https://trustmrr.com/startup/avium |
 | avocadosai.ch | n/d | $123 | -0.1% | +0.3% | 0 | 0 | https://trustmrr.com/startup/avocadosai-ch |
 | Confidential Startup | n/d | $70,605 | -1.9% | +1.3% | 0 | 0 | https://trustmrr.com/startup/b2bsaas |
 | bangr.sh | n/d | $29 | +0.0% | n/d | 0 | 0 | https://trustmrr.com/startup/bangr-sh |
@@ -467,10 +470,9 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | BettrBot | games | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/bettrbot |
 | BIG | n/d | $97,005 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/big |
 | BirthdayPage | n/d | $12 | -28.6% | -28.6% | 0 | 0 | https://trustmrr.com/startup/birthdaypage |
-| Brand On Demand, Inc. | saas | $174,722 | +0.8% | +1.5% | 0 | 0 | https://trustmrr.com/startup/brand-on-demand-inc |
+| Brand On Demand, Inc. | saas | $174,990 | +0.9% | +1.2% | 0 | 0 | https://trustmrr.com/startup/brand-on-demand-inc |
 | BuildOnDomains | n/d | $73 | -19.8% | -19.8% | 0 | 0 | https://trustmrr.com/startup/buildondomains |
-| Calendesk | productivity | $21,080 | -1.6% | -4.1% | 0 | 0 | https://trustmrr.com/startup/calendesk |
-| Capgo | developer-tools | $34,877 | +1.2% | -0.2% | 0 | 0 | https://trustmrr.com/startup/capgo |
+| Capgo | developer-tools | $34,917 | +1.2% | -0.8% | 0 | 0 | https://trustmrr.com/startup/capgo |
 | Carnage Bot | n/d | $18,746 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/carnage-bot |
 | CartBoss | saas | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/cartboss |
 | CBT ARTIFICIAL INTELLIGENCE TECHNOLOGY INC DBA ZUUZ | n/d | $4,397 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/cbt-artificial-intelligence-technology-inc-dba-zuuz |
@@ -481,16 +483,16 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Clawhosters.com | n/d | $1,138 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/clawhosters-com |
 | Clickbait INC | ai | $74 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/clickbait-inc |
 | ClipVault | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/clipvault |
+| Codédex | ai | $78,578 | -0.1% | +0.5% | 0 | 0 | https://trustmrr.com/startup/codedex |
 | CoinPay | fintech | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/coinpay |
 | ColdSire | marketing | $13,403 | -5.0% | -1.0% | 0 | 0 | https://trustmrr.com/startup/coldsire |
 | Private Enterprise | marketplace | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/confidential-startup-2-1 |
-| ConvertLabs | saas | $26,901 | -2.2% | -1.0% | 0 | 0 | https://trustmrr.com/startup/convertlabs |
 | Corsidia | education | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/corsidia |
 | Stealth Company | ecommerce | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/curet |
-| DataExpert / TechCreator | saas | $50,097 | -0.4% | -2.2% | 0 | 0 | https://trustmrr.com/startup/dataexpert-techcreator |
+| DataExpert / TechCreator | saas | $50,091 | -0.1% | -2.1% | 0 | 0 | https://trustmrr.com/startup/dataexpert-techcreator |
 | DataFast | n/d | $26,370 | -1.9% | +0.4% | 0 | 0 | https://trustmrr.com/startup/datafast |
 | Decor Copilot | n/d | $105 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/decor-copilot |
-| Defined Chase | saas | $4,675 | -23.0% | -21.6% | 0 | 0 | https://trustmrr.com/startup/defined-chase |
+| Defined Chase | saas | $4,673 | -22.9% | -21.5% | 0 | 0 | https://trustmrr.com/startup/defined-chase |
 | Unnamed Company | mobile-apps | $58,168 | +1.1% | +0.4% | 0 | 0 | https://trustmrr.com/startup/depuff-ai |
 | Digestly | n/d | $8 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/digestly |
 | Dijital Link - Link in bio | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/dijital-link-link-in-bio |
@@ -498,6 +500,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | DLV Guide | games | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/dlv-guide |
 | Dog Walker Central | n/d | $104 | +0.0% | -22.4% | 0 | 0 | https://trustmrr.com/startup/dog-walker-central |
 | Doors Delivered | ecommerce | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/doors-delivered |
+| Dotmarket.eu - Achat / vente de business web | ecommerce | $10,861 | -3.1% | +0.6% | 0 | 0 | https://trustmrr.com/startup/dotmarket-eu |
 | drills.golf | n/d | $33 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/drills-golf |
 | Dropkiller | n/d | $60,179 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/dropkiller |
 | DropPop | n/d | $27,758 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/droppop |
@@ -508,11 +511,10 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Evendeals | n/d | $28 | +0.0% | n/d | 0 | 0 | https://trustmrr.com/startup/evendeals |
 | Evergreen Support, LLC | customer-support | $24,500 | -3.9% | -3.9% | 0 | 0 | https://trustmrr.com/startup/evergreen-support-llc |
 | EverLearns | n/d | $304 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/everlearns |
-| Stealth Venture | n/d | $47,407 | -0.1% | +1.1% | 0 | 0 | https://trustmrr.com/startup/faceless-so |
+| Stealth Venture | n/d | $47,528 | -0.1% | -0.1% | 0 | 0 | https://trustmrr.com/startup/faceless-so |
 | FamilyPoints | n/d | $1,001 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/familypoints |
 | Private Venture | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/fast-scaling-saas |
 | Fiddl.art | entertainment | $1,334 | -1.3% | -21.0% | 0 | 0 | https://trustmrr.com/startup/fiddl-art |
-| Fidelatoo | customer-support | $6,912 | +1.0% | -0.8% | 0 | 0 | https://trustmrr.com/startup/fidelatoo |
 | Hidden Business | n/d | $1,588 | -3.6% | -3.6% | 0 | 0 | https://trustmrr.com/startup/fld |
 | Flowpost | n/d | $302 | -12.0% | -6.4% | 0 | 0 | https://trustmrr.com/startup/flowpost |
 | Private Venture | n/d | $653 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/floynk |
@@ -524,13 +526,13 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | GraphChinese | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/graphchinese |
 | Groups Watcher | n/d | $25,212 | -6.7% | -10.1% | 0 | 0 | https://trustmrr.com/startup/groups-watcher |
 | Gumroad | ecommerce | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/gumroad |
-| HabitKit | n/d | $35,491 | -0.1% | -0.5% | 0 | 0 | https://trustmrr.com/startup/habitkit |
+| HabitKit | n/d | $35,496 | -0.1% | -0.6% | 0 | 0 | https://trustmrr.com/startup/habitkit |
 | HanziStroke Pro — Lifetime Access | n/d | $81 | -5.8% | -2.1% | 0 | 0 | https://trustmrr.com/startup/hanzistroke-pro-lifetime-access |
 | Hidden Business | n/d | $11,958 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/hidden-business |
-| Hidden Business | mobile-apps | $161,408 | -0.9% | -0.0% | 0 | 0 | https://trustmrr.com/startup/hidden-business-12 |
+| Hidden Business | mobile-apps | $161,172 | -1.0% | -0.3% | 0 | 0 | https://trustmrr.com/startup/hidden-business-12 |
 | Hidden Business | n/d | $798 | -2.4% | -2.4% | 0 | 0 | https://trustmrr.com/startup/hidden-business-2 |
 | Hidden Business | saas | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/hidden-business-3 |
-| Hidden Business | n/d | $8,297 | -19.0% | -38.2% | 0 | 0 | https://trustmrr.com/startup/hidden-business-36 |
+| Hidden Business | n/d | $8,328 | -21.1% | -39.5% | 0 | 0 | https://trustmrr.com/startup/hidden-business-36 |
 | Stealth Company | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/hidden-company |
 | Hidden Jobs | n/d | $466 | -43.0% | -54.6% | 0 | 0 | https://trustmrr.com/startup/hidden-jobs |
 | Hidden Business | legal | $12,027 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/hidden-venture-12345 |
@@ -540,19 +542,17 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Anonymous Startup | health-fitness | $32,226 | +0.6% | -1.2% | 0 | 0 | https://trustmrr.com/startup/hyrox-fitness-app |
 | iCANDrivers | iot-hardware | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/icandrivers |
 | iCollect Everything - All Apps | mobile-apps | $15,990 | +1.1% | -0.1% | 0 | 0 | https://trustmrr.com/startup/icollect-everything-all-apps |
-| Indexsy | saas | $35,612 | +1.4% | -7.0% | 0 | 0 | https://trustmrr.com/startup/indexsy-consulting-ltd |
 | Hidden Business | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/infinity |
 | InsiteGPT | n/d | $182 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/insitegpt |
 | Private Venture | saas | $45,963 | +0.6% | +0.0% | 0 | 0 | https://trustmrr.com/startup/interactive-video-saas |
 | Kibu | ai | $234,319 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/kibu |
 | Kitze | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/kitze |
 | Knightvision | n/d | $232 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/knightvision |
-| Kraft Agency Limited | marketing | $2,079 | -0.3% | +0.4% | 0 | 0 | https://trustmrr.com/startup/kraft-agency-limited |
-| LaDataViz | design-tools | $2,876 | -5.6% | -2.7% | 0 | 0 | https://trustmrr.com/startup/ladataviz |
-| Laper | entertainment | $42,806 | -7.2% | -2.8% | 0 | 0 | https://trustmrr.com/startup/laper |
-| Launch Club | marketing | $21,493 | -12.6% | -12.6% | 0 | 0 | https://trustmrr.com/startup/launch-club |
+| Kome | n/d | $1,310 | -1.7% | +0.6% | 0 | 0 | https://trustmrr.com/startup/kome |
+| Kraft Agency Limited | marketing | $2,079 | -0.1% | +0.6% | 0 | 0 | https://trustmrr.com/startup/kraft-agency-limited |
+| Laper | entertainment | $42,153 | -8.1% | -3.3% | 0 | 0 | https://trustmrr.com/startup/laper |
 | Stealth Company | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/light-co |
-| Liinks | productivity | $32,143 | +0.4% | +0.1% | 0 | 0 | https://trustmrr.com/startup/liinks |
+| Liinks | productivity | $32,186 | +0.4% | -0.2% | 0 | 0 | https://trustmrr.com/startup/liinks |
 | Limesnap | n/d | $657 | -6.7% | -9.6% | 0 | 0 | https://trustmrr.com/startup/limesnap |
 | Linkship | n/d | $19 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/linkship |
 | LIZAONAIR | social-media | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/lizaonair |
@@ -567,11 +567,12 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Marky | marketing | $22,113 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/marky |
 | Maynuu | marketing | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/maynuu |
 | MDskills.ai | n/d | $79 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/mdskills-ai |
-| Anonymous Startup | health-fitness | $167,954 | +0.1% | +0.8% | 0 | 0 | https://trustmrr.com/startup/medical-practice-medical-consulting-agency |
+| Anonymous Startup | health-fitness | $167,424 | +0.1% | +1.4% | 0 | 0 | https://trustmrr.com/startup/medical-practice-medical-consulting-agency |
+| Headshotsly | n/d | $10 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/medshots-ai |
 | Memorable | fintech | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/memorable |
 | Hidden Business | n/d | $1,310 | -2.8% | +0.3% | 0 | 0 | https://trustmrr.com/startup/memoritree |
 | Mixels.ai | n/d | $226 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/mixels-ai |
-| Private Enterprise | n/d | $40,943 | +1.7% | -1.8% | 0 | 0 | https://trustmrr.com/startup/mobile-app-4 |
+| Private Enterprise | n/d | $40,986 | +1.5% | -1.6% | 0 | 0 | https://trustmrr.com/startup/mobile-app-4 |
 | MonitUp | n/d | $1,367 | -0.7% | -1.4% | 0 | 0 | https://trustmrr.com/startup/monitup |
 | Private Enterprise | saas | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/my-boost |
 | MyCater | saas | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/mycater |
@@ -584,16 +585,16 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | One Mint | no-code | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/one-mint |
 | OpenInbox.io | n/d | $308 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/openinbox-io |
 | Parallel Drive | ai | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/parallel-drive |
-| Confidential Startup | n/d | $35,797 | +0.7% | -0.1% | 0 | 0 | https://trustmrr.com/startup/parkeur |
+| Confidential Startup | n/d | $35,733 | +0.6% | -0.0% | 0 | 0 | https://trustmrr.com/startup/parkeur |
 | Pear MCP | n/d | $22 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/pear-mcp |
 | Personapp.io | n/d | $2,151 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/personapp-io |
 | Unnamed Company | utilities | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/photo-sharing |
-| Pluma | n/d | $1,134 | -5.6% | -8.4% | 0 | 0 | https://trustmrr.com/startup/pluma |
-| Plutio (Super Work AI) | ai | $19,520 | -1.1% | -1.6% | 0 | 0 | https://trustmrr.com/startup/plutio-super-work-ai |
+| Pluma | n/d | $1,130 | -3.3% | -2.1% | 0 | 0 | https://trustmrr.com/startup/pluma |
+| Plutio (Super Work AI) | ai | $19,551 | -1.3% | -2.6% | 0 | 0 | https://trustmrr.com/startup/plutio-super-work-ai |
 | PMSuite | customer-support | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/pmsuite |
 | PolyScout | n/d | $579 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/polyscout |
 | Porosheets | n/d | $31 | -39.0% | -11.0% | 0 | 0 | https://trustmrr.com/startup/porosheets |
-| POST BRIDGE | productivity | $51,205 | +1.3% | -0.6% | 0 | 0 | https://trustmrr.com/startup/post-bridge |
+| POST BRIDGE | productivity | $51,076 | +0.9% | -0.3% | 0 | 0 | https://trustmrr.com/startup/post-bridge |
 | Presscart | saas | $2,000 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/presscart |
 | PressWhizz | ai | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/presswhizz |
 | Private Enterprise | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/private-enterprise-16 |
@@ -604,8 +605,9 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Private Venture | n/d | $30,999 | -8.8% | -8.8% | 0 | 0 | https://trustmrr.com/startup/private-venture-6 |
 | Produce.so | n/d | $27,371 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/produce-so |
 | product0 | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/product0 |
+| Project A | entertainment | $68,301 | +4.4% | -2.8% | 0 | 0 | https://trustmrr.com/startup/project-a |
 | Prompt Builder | n/d | $1,514 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/prompt-builder-1 |
-| Promptwise | n/d | $68,533 | +0.7% | +0.8% | 0 | 0 | https://trustmrr.com/startup/promptwise |
+| Promptwise | n/d | $68,411 | +0.1% | -0.9% | 0 | 0 | https://trustmrr.com/startup/promptwise |
 | Stealth Company | analytics | $108,886 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/propgpt-ai-props-analysis |
 | PROSP | sales | $128,005 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/prosp |
 | Qoest | n/d | $4,274 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/qoest |
@@ -623,10 +625,11 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | RichPredict - Football Predictions, Free Tips, Betting Tips | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/richpredict-football-predictions-free-tips-betting-tips |
 | Roofclaw | ai | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/roofclaw |
 | RoomBase | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/roombase |
-| Private Enterprise | content-creation | $5,824 | -0.4% | n/d | 0 | 0 | https://trustmrr.com/startup/rtmp-in |
+| Private Enterprise | content-creation | $5,822 | -0.2% | n/d | 0 | 0 | https://trustmrr.com/startup/rtmp-in |
 | Saikyo, LLC | marketing | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/saikyo-llc |
 | Salesrobot, INC | saas | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/salesrobot-inc |
 | Scanly | n/d | $130 | +0.0% | -8.3% | 0 | 0 | https://trustmrr.com/startup/scanly |
+| SEOBOT | ai | $27,165 | -4.1% | -1.1% | 0 | 0 | https://trustmrr.com/startup/seobot |
 | Seozast | n/d | $16 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/seozast |
 | Sherpa | education | $25,773 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/sherpa |
 | ShipFast | ai | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/shipfast |
@@ -636,9 +639,9 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | SkipCut | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/skipcut |
 | SKRT SKRRT | entertainment | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/skrt-skrrt |
 | SMMDealFinder.com | ai | $8,588 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/smmdealfinder-com |
-| Sneakmart | ecommerce | $75 | -17.0% | -1.6% | 0 | 0 | https://trustmrr.com/startup/sneakmart |
-| Speel.co | n/d | $60,968 | -1.5% | +0.3% | 0 | 0 | https://trustmrr.com/startup/speel-co |
-| Stack Influence | marketing | $26,694 | +0.0% | -0.6% | 0 | 0 | https://trustmrr.com/startup/stack-influence |
+| Sneakmart | ecommerce | $75 | -16.9% | -7.9% | 0 | 0 | https://trustmrr.com/startup/sneakmart |
+| Speel.co | n/d | $60,855 | -1.4% | +0.6% | 0 | 0 | https://trustmrr.com/startup/speel-co |
+| Stack Influence | marketing | $26,694 | +0.0% | +1.1% | 0 | 0 | https://trustmrr.com/startup/stack-influence |
 | Stan | content-creation | $3,569,654 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/stan |
 | Private Venture | ecommerce | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/startup-c1c2309f6b2e |
 | StatsPanda.com | news-magazines | $25 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/statspanda-com |
@@ -649,11 +652,12 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Stealth Company | n/d | $13,720 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/stealth-company-8 |
 | Stealth Company | marketplace | $63,064 | +0.1% | -7.9% | 0 | 0 | https://trustmrr.com/startup/stealth-company-9 |
 | Private Venture | recruiting | $6,639 | -1.1% | +0.0% | 0 | 0 | https://trustmrr.com/startup/stealth-company-global-job-board |
-| Livity | ai | $110,804 | +0.9% | -1.1% | 0 | 0 | https://trustmrr.com/startup/stealth-venture-15 |
+| Livity | ai | $110,962 | +1.0% | -1.0% | 0 | 0 | https://trustmrr.com/startup/stealth-venture-15 |
 | Stealth Venture | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/stealth-venture-23 |
-| Stealth Venture | n/d | $208,060 | +0.1% | +1.2% | 0 | 0 | https://trustmrr.com/startup/stealth-venture-3 |
+| Stealth Venture | n/d | $208,413 | +0.5% | +1.7% | 0 | 0 | https://trustmrr.com/startup/stealth-venture-3 |
 | Stealth Venture | n/d | $45,892 | -8.7% | -1.4% | 0 | 0 | https://trustmrr.com/startup/stealth-venture-34 |
 | STELLA PROXIES | saas | $636 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/stella-proxies |
+| Steps: Workout & Pedometer | n/d | $561 | +1.2% | -0.2% | 0 | 0 | https://trustmrr.com/startup/steps-workout-pedometer |
 | studychat.app | n/d | $52 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/studychat-app |
 | Subclip | n/d | $42 | -24.4% | -25.9% | 0 | 0 | https://trustmrr.com/startup/subclip |
 | Supergrow | analytics | $79,479 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/supergrow |
@@ -666,24 +670,22 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Textwork | real-estate | $2,004 | +0.0% | n/d | 0 | 0 | https://trustmrr.com/startup/textwork |
 | The Autopilot ( Newsletter ) | news-magazines | $649 | -2.0% | -4.5% | 0 | 0 | https://trustmrr.com/startup/the-autopilot-newsletter |
 | The World Now | n/d | $39 | +0.0% | -4.4% | 0 | 0 | https://trustmrr.com/startup/the-world-now |
-| Think again | ai | $43 | -0.4% | +0.9% | 0 | 0 | https://trustmrr.com/startup/think-again |
+| Think again | ai | $43 | -0.2% | +1.3% | 0 | 0 | https://trustmrr.com/startup/think-again |
 | tinyCRM | n/d | $283 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/tinycrm |
 | Track My Geo | n/d | $4 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/track-my-geo |
+| TranslateMom | n/d | $3,845 | -0.3% | -1.3% | 0 | 0 | https://trustmrr.com/startup/translatemom |
 | Anonymous Startup | entertainment | $111,544 | +2.8% | +1.1% | 0 | 0 | https://trustmrr.com/startup/tro-kik |
 | True Moments | n/d | $29 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/true-moments |
 | Stealth Company | n/d | $100 | +0.0% | +1.5% | 0 | 0 | https://trustmrr.com/startup/true-permit |
 | TypeBoost | n/d | $16 | -0.1% | +0.1% | 0 | 0 | https://trustmrr.com/startup/typeboost |
-| uhoh.com | customer-support | $42,647 | -15.4% | -28.2% | 0 | 0 | https://trustmrr.com/startup/uhoh-com |
 | Uncoflow | n/d | $690 | -0.5% | +0.6% | 0 | 0 | https://trustmrr.com/startup/uncoflow |
 | Unsection | n/d | $293 | +0.0% | -5760.0% | 0 | 0 | https://trustmrr.com/startup/unsection |
 | UV-Blocker | ecommerce | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/uv-blocker |
 | VECTOSOLVE | n/d | $1,795 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/vectosolve |
 | Verceltics — Hosting & Domains | n/d | $58 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/verceltics-hosting-domains |
-| Vid.AI | ai | $55,960 | -1.1% | -5.2% | 0 | 0 | https://trustmrr.com/startup/vidai-llc |
+| Vid.AI | ai | $55,983 | +0.1% | -2.0% | 0 | 0 | https://trustmrr.com/startup/vidai-llc |
 | Vignette ID - highway & toll payments. Route planner | mobile-apps | $36 | -0.8% | -1.3% | 0 | 0 | https://trustmrr.com/startup/vignette-id |
 | VirtualJK | n/d | $48,492 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/virtualjk |
-| Voxdub | n/d | $1,175 | -5.5% | -2.0% | 0 | 0 | https://trustmrr.com/startup/voxdub |
-| WaLead AI | customer-support | $30,769 | +0.2% | -3.8% | 0 | 0 | https://trustmrr.com/startup/walead-ai |
 | Web3Forms | developer-tools | $44,757 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/web3forms |
 | What's the app :)? | n/d | $699 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/what-s-the-app |
 | Whisper | n/d | $225 | +0.3% | -16.8% | 0 | 0 | https://trustmrr.com/startup/whisper |
@@ -693,7 +695,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Xquik | n/d | $2,153 | -6.9% | -14.3% | 0 | 0 | https://trustmrr.com/startup/xquik |
 | YAOKA | n/d | $115 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/yaoka |
 | Yaps AI | n/d | $3,078 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/yaps-ai |
-| yew | ai | $2,312 | -6.2% | -2.2% | 0 | 0 | https://trustmrr.com/startup/yew |
+| yew | ai | $2,220 | -8.9% | -4.8% | 0 | 0 | https://trustmrr.com/startup/yew |
 | ZyloChat | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/zylochat |
 | Aiexposuretool.com | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/aiexposuretool-com |
 | Failment | n/d | $251 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/failment |
@@ -702,7 +704,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | FlowBaseHQ | n/d | $89 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/flowbasehq |
 | Leverage | real-estate | $15,499 | -46.6% | -47.1% | 0 | 0 | https://trustmrr.com/startup/leverage |
 | MojaDiploma | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/media-z-o |
-| Stealth Venture | n/d | $400 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/stealth-venture-10 |
+| Stealth Venture | n/d | $0 | -100.0% | -100.0% | 0 | 0 | https://trustmrr.com/startup/stealth-venture-10 |
 | Private Venture | saas | $246,780 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/kl23iod2mdka |
 | Unnamed Company | ecommerce | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/zachis-stealth-comp |
 | Abun.com | n/d | $125 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/abun-com |
@@ -745,7 +747,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Tomato.gg | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/tomato-gg |
 | TrackAI | health-fitness | $19,437 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/trackai |
 | UnfollowersTrack | n/d | $2,536 | -10.4% | -15.2% | 0 | 0 | https://trustmrr.com/startup/unfollowerstrack |
-| Private Venture | games | $1,256 | -1.5% | -1.5% | 0 | 0 | https://trustmrr.com/startup/waifu |
+| Private Venture | games | $1,260 | -1.8% | -3.5% | 0 | 0 | https://trustmrr.com/startup/waifu |
 | WhittleOS | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/whittleos |
 | XFastest (Startup for Sale) | n/d | $152 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/xfastest |
 | Camzy | n/d | $30 | +0.4% | +0.4% | 0 | 0 | https://trustmrr.com/startup/camzy |
@@ -758,11 +760,12 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | HEDGEFUN | n/d | $0 | -100.0% | -100.0% | 0 | 0 | https://trustmrr.com/startup/hedgefun |
 | Private Venture | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/jewelryai |
 | jobvouch.co | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/jobvouch-co |
+| Nonyxa | n/d | $151 | -9.6% | -12.2% | 0 | 0 | https://trustmrr.com/startup/nonyxa |
 | Paperarchive | n/d | $55 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/paperarchive |
 | Saylo AI | n/d | $42 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/saylo-ai |
 | SMSGo | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/smsgo |
 | viewmax | n/d | $1,109 | -15.0% | -0.3% | 0 | 0 | https://trustmrr.com/startup/viewmax |
-| coldcaller.pro | utilities | $2,237 | -3.2% | n/d | 0 | 0 | https://trustmrr.com/startup/coldcallerpro |
+| coldcaller.pro | utilities | $2,238 | -3.0% | -0.4% | 0 | 0 | https://trustmrr.com/startup/coldcallerpro |
 | H1BVisajobs.com | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/h1bvisajobs-com |
 | tuziyo | n/d | $19 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/tuziyo |
 | WorkWay | n/d | $1 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/workway |
@@ -783,7 +786,6 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Hirevate | n/d | $30 | -50.0% | -50.0% | 0 | 0 | https://trustmrr.com/startup/hirevate |
 | DYQR | n/d | $10 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/meathill-llc |
 | Private Venture | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/private-venture-57 |
-| AI MONEY GROUP | education | $8,780 | -0.7% | n/d | 0 | 0 | https://trustmrr.com/startup/ai-money-group |
 | Karmable, Inc. | n/d | $16,500 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/karmable-inc |
 | MakerThrive | community | $1,200 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/makerthrive |
 | MON ATELIER | n/d | $2,895 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/mon-atelier |
@@ -802,7 +804,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | RankBid | n/d | $259 | +0.0% | -72.7% | 0 | 0 | https://trustmrr.com/startup/rankbidlol |
 | Ship Claw | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/ship-claw |
 | VinoVeo | iot-hardware | $79 | -0.4% | -0.3% | 0 | 0 | https://trustmrr.com/startup/vinoveo |
-| Lead Scorer | n/d | $1,618 | -6.0% | -11.9% | 0 | 0 | https://trustmrr.com/startup/lead-scorer |
+| Lead Scorer | n/d | $1,604 | -6.5% | -5.1% | 0 | 0 | https://trustmrr.com/startup/lead-scorer |
 | Real work remote | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/real-work-remote |
 | Trigv | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/trigv |
 | Chatbase | ai | $863,632 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/chatbase |
@@ -821,9 +823,8 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | AllToken | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/alltoken |
 | Athletiks | health-fitness | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/athletiks |
 | Mediaboost | news-magazines | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/mediaboost |
-| OmegleWeb | community | $41,807 | -7.6% | +0.6% | 0 | 0 | https://trustmrr.com/startup/omegleweb |
 | Prism | n/d | $9 | +0.0% | n/d | 0 | 0 | https://trustmrr.com/startup/prism |
-| QR Code AI | design-tools | $14,017 | -1.7% | -1.5% | 0 | 0 | https://trustmrr.com/startup/qr-code-ai |
+| QR Code AI | design-tools | $13,995 | -2.5% | -3.2% | 0 | 0 | https://trustmrr.com/startup/qr-code-ai |
 | Reframe: AI Voice Agent for Businesses | n/d | $390 | -0.5% | -207.8% | 0 | 0 | https://trustmrr.com/startup/reframe-cx-inc |
 | thestrip | n/d | $6 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/thestrip |
 | UpskyAI | n/d | $27 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/upsky-llc |
@@ -836,7 +837,6 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | 1418 Technologies LLC | n/d | $63 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/1418-technologies-llc |
 | JustShipIt | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/justshipit |
 | Motoko UI | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/motoko-ui |
-| Orbitagents | n/d | $2,432 | -27.6% | -15.6% | 0 | 0 | https://trustmrr.com/startup/orbitagents |
 | Portrait Director | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/portrait-director |
 | Stoïk | saas | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/stoik |
 | Web Maker | n/d | $8 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/web-maker |
@@ -844,7 +844,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Donald Chu | n/d | $280 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/donald-chu |
 | Lexicon Labs s.r.o. | n/d | $449 | +0.0% | n/d | 0 | 0 | https://trustmrr.com/startup/lexicon-labs-s-r-o |
 | Pathos | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/pathos |
-| Verbi | education | $27,447 | +0.0% | -4.6% | 0 | 0 | https://trustmrr.com/startup/verbi |
+| Verbi | education | $27,443 | -0.5% | -5.0% | 0 | 0 | https://trustmrr.com/startup/verbi |
 | Localdock | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/localdock |
 | NEXT LABS LLC | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/next-labs-llc |
 | Sales Farmer | n/d | $26 | -72.5% | -35.8% | 0 | 0 | https://trustmrr.com/startup/sales-farmer |
@@ -852,9 +852,8 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | 140.6 | n/d | $150 | -0.5% | -3.1% | 0 | 0 | https://trustmrr.com/startup/140-6 |
 | AMBROSELLI ARNAUD | n/d | $9 | -0.4% | +1.0% | 0 | 0 | https://trustmrr.com/startup/i18n-keyless |
 | ReelsMeals | n/d | $18 | -0.8% | -6.5% | 0 | 0 | https://trustmrr.com/startup/reelsmeals |
-| smartinterview.ai | n/d | $302 | -1.2% | +0.5% | 0 | 0 | https://trustmrr.com/startup/smartinterview-ai |
 | HitBid | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/hitbid |
-| LaunchPost.app | n/d | $52 | -0.6% | +0.1% | 0 | 0 | https://trustmrr.com/startup/launchpostapp |
+| LaunchPost.app | n/d | $52 | -0.3% | +1.0% | 0 | 0 | https://trustmrr.com/startup/launchpostapp |
 | Tern | n/d | $7 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/tern |
 | Paxmod | n/d | $29 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/paxmod |
 | ReelMeal | n/d | $11 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/reelmeal |
@@ -870,7 +869,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Marclou | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/marclou-1 |
 | SoundScrub | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/soundscrub |
 | freeupmymac | n/d | $13 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/freeupmymac |
-| Magnetic Funnels | sales | $905 | +0.5% | -0.8% | 0 | 0 | https://trustmrr.com/startup/magnetic-funnels |
+| Magnetic Funnels | sales | $905 | +0.2% | -0.9% | 0 | 0 | https://trustmrr.com/startup/magnetic-funnels |
 | Wysera | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/wysera |
 | Breeze: Panic Attack & Anxiety | n/d | $20 | +0.0% | -42.5% | 0 | 0 | https://trustmrr.com/startup/breeze |
 | Hidden Business | n/d | $266 | +0.0% | -1.5% | 0 | 0 | https://trustmrr.com/startup/hidden-business-29 |
@@ -883,20 +882,19 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Personal Color Analysis - T&F | n/d | $237 | -15.8% | -29.2% | 0 | 0 | https://trustmrr.com/startup/personal-color-analysis-t-f |
 | FixWalk | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/fixwalk |
 | Seedance Art | n/d | $5,600 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/seedance-art |
+| CreativeClaw | design-tools | $13,770 | -3.4% | -0.6% | 0 | 0 | https://trustmrr.com/startup/creativeclaw |
 | Arazio For Mac | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/arazio |
 | BasinCheck | iot-hardware | $895 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/basincheck |
 | CitezMoi | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/citezmoi |
 | WindowShot | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/windowshot |
 | Hidden Business | n/d | $361 | -0.4% | +0.7% | 0 | 0 | https://trustmrr.com/startup/paireeo-inc |
 | Plumlet | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/plumlet |
-| Stealth Company | mobile-apps | $104,077 | +1.9% | -0.0% | 0 | 0 | https://trustmrr.com/startup/stealth-company-53 |
 | TypeLab | n/d | $10 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/typelab |
 | Verbicrucix | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/verbicrucix |
-| Anonymous Startup | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/anonymous-startup-53 |
+| Anonymous Startup | entertainment | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/anonymous-startup-53 |
 | IndieNeed | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/indie-need |
-| Confidential Startup | ai | $182,562 | +0.3% | -3.7% | 0 | 0 | https://trustmrr.com/startup/online-edtech |
+| Confidential Startup | ai | $178,462 | -3.7% | -8.3% | 0 | 0 | https://trustmrr.com/startup/online-edtech |
 | Private Enterprise | n/d | $494 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/private-enterprise-48 |
-| White Glove Content | social-media | $45,151 | -10.8% | -3.8% | 0 | 0 | https://trustmrr.com/startup/white-glove-content |
 | Anonymous Startup | n/d | $311 | -9.2% | -13.9% | 0 | 0 | https://trustmrr.com/startup/anonymous-startup-32 |
 | BIRAȘ FLAVIUS-CĂTĂLIN PERSOANĂ FIZICĂ AUTORIZATĂ | n/d | $68 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/bira-flavius-c-t-lin-persoan-fizic-autorizat |
 | MIRRA | n/d | $51 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/mirra |
@@ -909,13 +907,14 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Apparate Pty Ltd | n/d | $0 | -100.0% | n/d | 0 | 0 | https://trustmrr.com/startup/apparate-pty-ltd |
 | HeyNews | news-magazines | $655 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/heynews |
 | Hidden Business | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/partli |
+| SalesShortcut Inc. | n/d | $1,550 | +0.0% | -19.2% | 0 | 0 | https://trustmrr.com/startup/salesshortcut-inc |
 | Tiny App Studio | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/tiny-app-studio |
 | Troy Underwood | n/d | $351 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/troy-underwood |
 | xingqiaosub | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/xingqiaosub |
 | Rentay | n/d | $314 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/rentay |
 | Festejar | entertainment | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/festejar |
 | INTERNI IA | n/d | $39 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/interni-ia |
-| Podawaa | marketing | $57,985 | -3.1% | -0.4% | 0 | 0 | https://trustmrr.com/startup/podawaa |
+| Podawaa | marketing | $58,173 | -1.9% | +1.4% | 0 | 0 | https://trustmrr.com/startup/podawaa |
 | SlapMac Go | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/slapmac-go |
 | slidelabs.net | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/slidelabs-net |
 | Private Enterprise | saas | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/zescale |
@@ -939,6 +938,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Fisc AI from Heberking | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/fisc-ai-from-heberking |
 | LandBankSearch.com | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/landbanksearch-com |
 | Solopreneurs.dev | n/d | $9 | +0.0% | n/d | 0 | 0 | https://trustmrr.com/startup/solopreneurs |
+| Windmill Growth, LLC | marketing | $109,496 | -2.6% | -3.1% | 0 | 0 | https://trustmrr.com/startup/windmill-growth-llc |
 | Focal | n/d | $343 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/focal |
 | GLOWY | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/glowy |
 | HereMyLinks | n/d | $24 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/heremylinks |
@@ -948,7 +948,6 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | FF GROUP LLC | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/ff-group-llc |
 | Private Enterprise | n/d | $30,325 | +0.1% | -5.3% | 0 | 0 | https://trustmrr.com/startup/private-enterprise-68 |
 | Vibeclipper | n/d | $29 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/vibeclipper |
-| Linkie | n/d | $419 | -8.3% | -17.4% | 0 | 0 | https://trustmrr.com/startup/linkie |
 | AskCory | n/d | $291 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/askcory |
 | Stamp | n/d | $3 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/stamp |
 | WESAM.ai | n/d | $7,304 | +0.0% | -0.0% | 0 | 0 | https://trustmrr.com/startup/wesam-inc |
@@ -957,11 +956,13 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Vruum | n/d | $600 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/vruum |
 | AntForms | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/antforms |
 | Hidden Business | n/d | $42 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/arcotype |
-| isMalicious | n/d | $1,729 | -0.5% | -5.7% | 0 | 0 | https://trustmrr.com/startup/ismalicious |
+| isMalicious | n/d | $1,729 | -0.3% | -5.4% | 0 | 0 | https://trustmrr.com/startup/ismalicious |
 | KittyMessages | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/kittymessages |
+| Poket - Photobooth & Polaroid | n/d | $113 | -8.9% | -5.1% | 0 | 0 | https://trustmrr.com/startup/poket-photobooth-polaroid |
 | Private Enterprise | n/d | $9 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/private-enterprise-44 |
 | Tradely | n/d | $43 | -0.5% | n/d | 0 | 0 | https://trustmrr.com/startup/tradely |
 | Stealth Venture | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/startup-dc384319ddd4 |
+| Domer AI | n/d | $78 | -11.3% | -40.6% | 0 | 0 | https://trustmrr.com/startup/domer-ai |
 | Hypit-AI | n/d | $16,320 | -12.0% | -14.3% | 0 | 0 | https://trustmrr.com/startup/hypit-ai |
 | The Pepino Brand | n/d | $108 | -0.2% | n/d | 0 | 0 | https://trustmrr.com/startup/the-pepino-brand |
 | VoteMapper | n/d | $15 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/votemapper |
@@ -970,14 +971,14 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Dilutracker | n/d | $1,438 | -4.6% | -0.2% | 0 | 0 | https://trustmrr.com/startup/dilutracker |
 | ExportYourSite | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/exportyoursite |
 | Stealth Venture | education | $22,959 | -3.9% | -2.2% | 0 | 0 | https://trustmrr.com/startup/freetcf |
-| fuelprice.io | n/d | $648 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/fuelprice-io |
+| fuelprice.io | n/d | $644 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/fuelprice-io |
 | Helios | productivity | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/helios |
 | ihatepdf.cv | n/d | $1,194 | +0.0% | -33.4% | 0 | 0 | https://trustmrr.com/startup/ihatepdf-cv |
 | Michael Veail | customer-support | $22,624 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/michael-veail |
 | LC | n/d | $5,634 | -0.0% | -0.0% | 0 | 0 | https://trustmrr.com/startup/lc |
 | StreamNeo | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/streamneo |
 | All Love Here | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/all-love-here |
-| Nutria (9e3eaa) | health-fitness | $47,013 | -0.0% | +0.5% | 0 | 0 | https://trustmrr.com/startup/nutria-9e3eaa |
+| Nutria (9e3eaa) | health-fitness | $47,019 | +0.1% | +0.6% | 0 | 0 | https://trustmrr.com/startup/nutria-9e3eaa |
 | Pet Plus Us | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/pet-plus-us |
 | Bytesweep | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/bytesweep |
 | ClearBar Mac App | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/clearbar-mac-app |
@@ -988,7 +989,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Habitrex | n/d | $6 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/habitrex |
 | llmstxt.studio | n/d | $48 | -0.3% | -0.5% | 0 | 0 | https://trustmrr.com/startup/llmstxt-studio |
 | Otomizer | n/d | $178 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/otomizer |
-| Private Venture | ai | $43,578 | +0.4% | -1.9% | 0 | 0 | https://trustmrr.com/startup/private-venture-84 |
+| Private Venture | ai | $43,527 | +0.8% | -1.1% | 0 | 0 | https://trustmrr.com/startup/private-venture-84 |
 | THE BLIZZARD WIZARD - Snow Removal Company | green-tech | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/the-blizzard-wizard-snow-removal-company |
 | DOFOTT | n/d | $15 | +0.0% | -25.0% | 0 | 0 | https://trustmrr.com/startup/dofott |
 | Pactole | n/d | $46 | -0.4% | -0.3% | 0 | 0 | https://trustmrr.com/startup/pactole |
@@ -1009,6 +1010,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Halo | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/halo-mac |
 | LaunchOnIt | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/launch-on-it |
 | Math Ai | n/d | $12 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/math-ai |
+| Private Venture | no-code | $25,917 | +1.7% | -8.8% | 0 | 0 | https://trustmrr.com/startup/mausbot |
 | PH Lifestyle | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/ph-lifestyle |
 | Stack0 | n/d | $38 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/stack0 |
 | Project 1 | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/stealth-company-80 |
@@ -1026,20 +1028,18 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Stivio | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/stivio |
 | BrandShots | n/d | $10 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/brandshots |
 | Layover+ | n/d | $3 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/layoverplus |
-| ShopTok | n/d | $9,267 | -11.6% | -16.6% | 0 | 0 | https://trustmrr.com/startup/shoptok |
+| ShopTok | n/d | $9,064 | -13.7% | -18.8% | 0 | 0 | https://trustmrr.com/startup/shoptok |
 | Private Enterprise | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/startup-7aa4ac9da070 |
 | Tether | n/d | $11 | +0.0% | -47.3% | 0 | 0 | https://trustmrr.com/startup/tether |
 | Intentsly | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/intentsly |
 | Runifit | n/d | $80 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/runifit |
-| TravelMaxx | n/d | $673 | -8.6% | -6.6% | 0 | 0 | https://trustmrr.com/startup/travelmaxx |
+| TravelMaxx | n/d | $641 | -10.8% | -6.5% | 0 | 0 | https://trustmrr.com/startup/travelmaxx |
 | Aura++ | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/aura |
 | com․forexnews․app | n/d | $50 | -14.8% | -34.8% | 0 | 0 | https://trustmrr.com/startup/com-forexnews-app |
 | Fud AI - Calorie Tracker | n/d | $43 | +0.0% | -163.2% | 0 | 0 | https://trustmrr.com/startup/fud-ai |
 | ImageRoute | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/imageroute |
 | walldecor.io | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/walldecor-io |
-| Alchie | n/d | $8,432 | -8.8% | -5.7% | 0 | 0 | https://trustmrr.com/startup/alchie |
 | ECOMSTATEMENT.COM | n/d | $1,127 | -0.7% | +0.4% | 0 | 0 | https://trustmrr.com/startup/ecomstatement-com |
-| Private Enterprise | n/d | $13,438 | +0.1% | -0.3% | 0 | 0 | https://trustmrr.com/startup/private-enterprise-64 |
 | SpaceWise | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/spacewise |
 | Task Pocket | n/d | $8 | +0.0% | -100.0% | 0 | 0 | https://trustmrr.com/startup/task-pocket |
 | Toolfound | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/toolfound |
@@ -1047,12 +1047,11 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Brandiz | n/d | $1,712 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/brandiz |
 | Coralflavor | n/d | $3,860 | -9.8% | -7.7% | 0 | 0 | https://trustmrr.com/startup/coralflavor |
 | FoundersDeck | n/d | $35 | -2.2% | -2.5% | 0 | 0 | https://trustmrr.com/startup/foundersdeck |
-| INXANITY Labs — Browser Gaming & AI Modding Platform | n/d | $527 | -7.1% | -0.5% | 0 | 0 | https://trustmrr.com/startup/inxanity-labs |
 | KathaDaily | n/d | $2 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/kathadaily |
+| Stealth Company | n/d | $27,330 | -0.2% | -2.8% | 0 | 0 | https://trustmrr.com/startup/stealth-company-16 |
 | uCV | recruiting | $125 | -0.5% | -48.9% | 0 | 0 | https://trustmrr.com/startup/ucv |
 | Stealth Company | mobile-apps | $25,119 | -2.9% | -0.1% | 0 | 0 | https://trustmrr.com/startup/aikeyboard |
 | ebookdone.com | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/ebookdone-com |
-| Kolbo.AI | design-tools | $54,817 | +3.0% | -0.7% | 0 | 0 | https://trustmrr.com/startup/kolbo-ai |
 | SkillVault | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/skillvault |
 | vishnugopy | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/vishnugopy |
 | Illos | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/illos |
@@ -1064,7 +1063,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | APIPod | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/apipod |
 | Private Venture | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/hugo-mobile-app-04 |
 | Berrycrawl | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/berrycrawl |
-| Private Venture | marketing | $38,131 | -2.3% | -2.4% | 0 | 0 | https://trustmrr.com/startup/startup-532037cbd4f0 |
+| Private Venture | marketing | $38,131 | -4.5% | -5.2% | 0 | 0 | https://trustmrr.com/startup/startup-532037cbd4f0 |
 | TechAccountingPro | crypto-web3 | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/techaccountingpro |
 | comedeez | n/d | $18 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/comedeez |
 | Nudgen LLC | n/d | $0 | -100.0% | -100.0% | 0 | 0 | https://trustmrr.com/startup/nudgen-llc |
@@ -1073,7 +1072,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | mecartoo | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/mecartoo |
 | Hearless | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/hearless |
 | lumabar | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/lumabar |
-| pealHQ | n/d | $53 | -0.3% | +0.9% | 0 | 0 | https://trustmrr.com/startup/pealhq |
+| pealHQ | n/d | $53 | -0.3% | +1.1% | 0 | 0 | https://trustmrr.com/startup/pealhq |
 | Prospo | n/d | $29 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/prospo |
 | CS2 Demo Viewer in 3D - Then Play The Moment | n/d | $175 | -6.2% | -25.2% | 0 | 0 | https://trustmrr.com/startup/viewer-memorin-app |
 | TringPhone | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/tringphone |
@@ -1088,6 +1087,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Authormity | n/d | $29 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/authormity-space |
 | DM Champ | customer-support | $135,927 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/dm-champ |
 | DaFreeAi | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/drafterplus |
+| Heyron | community | $15,007 | -3.0% | +0.9% | 0 | 0 | https://trustmrr.com/startup/heyron |
 | Trailback for Mac & Windows | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/trailback |
 | Hidden Business | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/hidden-business-43 |
 | JewelAI | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/jewelai |
@@ -1096,14 +1096,15 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | ClaimCity | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/claimcity |
 | StoryStitch | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/storystitch |
 | Tangible | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/tangible |
-| Deeplead.io | n/d | $37,754 | +1.0% | -6.9% | 0 | 0 | https://trustmrr.com/startup/deeplead-io |
-| Digidoktor | health-fitness | $14,953 | -2.2% | +0.4% | 0 | 0 | https://trustmrr.com/startup/digidoktor |
+| CatalogoHoy | n/d | $627 | +0.6% | -7.6% | 0 | 0 | https://trustmrr.com/startup/catalogohoy |
+| Digidoktor | health-fitness | $14,936 | -2.0% | +0.6% | 0 | 0 | https://trustmrr.com/startup/digidoktor |
 | Habit Mosaic | n/d | $3 | +0.0% | -40.8% | 0 | 0 | https://trustmrr.com/startup/habit-mosaic |
 | Hothelia | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/hothelia |
+| Jiro Build | n/d | $501 | +1.0% | -3.8% | 0 | 0 | https://trustmrr.com/startup/jiro-build |
 | KEYBOARD SPA | iot-hardware | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/keyboard-spa |
 | ARNTREAL | ecommerce | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/arntreal |
 | Kumiko - AI window manager | n/d | $3 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/jahvix-studios |
-| Anonymous Startup | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/livekhutbah |
+| Anonymous Startup | n/d | $41 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/livekhutbah |
 | Stealth Company | n/d | $76,188 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/stealth-company-97 |
 | BlackFridayDeals.dev | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/blackfridaydeals |
 | Find My Saas | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/find-my-saas |
@@ -1111,11 +1112,11 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | MVP Stack LLC | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/mvp-stack-llc |
 | Salons en France | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/salons-en-france |
 | Stealth Venture | n/d | $26,229 | -3.8% | -10.3% | 0 | 0 | https://trustmrr.com/startup/stealth-venture-44 |
-| Stencil AI | design-tools | $48,697 | -0.9% | -1.0% | 0 | 0 | https://trustmrr.com/startup/stencil-ai |
-| Unnamed Company | mobile-apps | $52,308 | -3.6% | +0.4% | 0 | 0 | https://trustmrr.com/startup/unnamed-company-69 |
+| Stencil AI | design-tools | $48,703 | -0.5% | -0.7% | 0 | 0 | https://trustmrr.com/startup/stencil-ai |
+| Unnamed Company | mobile-apps | $52,457 | -3.1% | +0.9% | 0 | 0 | https://trustmrr.com/startup/unnamed-company-69 |
 | aijet.cc | n/d | $20 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/aijet-cc |
 | Foundri | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/foundri |
-| SkinPal AI | n/d | $1,073 | -7.5% | -0.5% | 0 | 0 | https://trustmrr.com/startup/skinpal-ai |
+| SkinPal AI | n/d | $1,064 | -9.2% | -2.3% | 0 | 0 | https://trustmrr.com/startup/skinpal-ai |
 | 12testers14day | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/12testers14day |
 | Bitcoin Companies | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/bitcoin-companies |
 | InsiderFlow | n/d | $43 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/insiderflow |
@@ -1125,7 +1126,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Popgift.ai | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/popgift-ai |
 | FUXUX | n/d | $82 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/fuxux |
 | Lumina Frontier | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/lumina-frontier |
-| Slabsz | n/d | $139 | -4.7% | -26.1% | 0 | 0 | https://trustmrr.com/startup/slabsz |
+| Slabsz | n/d | $139 | -0.3% | -15.5% | 0 | 0 | https://trustmrr.com/startup/slabsz |
 | Anonymous Startup | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/opencheap |
 | Ship or Die | community | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/ship-or-die |
 | HARRY THE BLAZE | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/razorpay-business-20 |
@@ -1143,7 +1144,7 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Hidden Business | green-tech | $12 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/startup-f2ff286120fb |
 | LetsLaunch | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/letslaunch |
 | PitchHired | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/pitchhired |
-| Veo3 Gen | n/d | $273 | -14.7% | -14.2% | 0 | 0 | https://trustmrr.com/startup/veo3-gen |
+| Veo3 Gen | n/d | $273 | -14.7% | -14.1% | 0 | 0 | https://trustmrr.com/startup/veo3-gen |
 | AGENTPLANNERS | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/agentplanners |
 | Deframer | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/deframer |
 | Flygen | n/d | $286 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/flygen |
@@ -1158,3 +1159,4 @@ Tutte le startup con storico sufficiente, ordinate per score.
 | Faceless Vidz | n/d | $160 | +0.0% | +0.0% | 0 | 0 | https://trustmrr.com/startup/faceless-vidz |
 | WinkLingo | n/d | $21 | -19.0% | -19.0% | 0 | 0 | https://trustmrr.com/startup/winklingo |
 | Pokey | n/d | $0 | n/d | n/d | 0 | 0 | https://trustmrr.com/startup/pokey |
+| MiroMiro | n/d | $240 | -3.3% | -3.2% | 0 | 0 | https://trustmrr.com/startup/miromiro |
